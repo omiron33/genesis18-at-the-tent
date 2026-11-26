@@ -1,0 +1,725 @@
+{
+ "title": "At the Tent (Genesis 18)",
+ "fps": 60,
+ "tier": "ultra",
+ "samples": 16,
+ "scenes": [
+  {
+   "at": "0s",
+   "slug": "title",
+   "screen": "High noon at Mambre: low over hot straw to the great oak and the open tent; heat shakes the air; the title stands in the sky.",
+   "purpose": "High noon at Mambre",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "hold": "title over the opening bars"
+  },
+  {
+   "at": 0,
+   "slug": "appeared",
+   "screen": "On \"appeared\" white-gold light comes down through the oak; the leaf shadows on the dust swing round and the straw bows away.",
+   "purpose": "On \"appeared\" white-gold light comes down through the oak; the leaf shadows on the dust swing round and the straw bows away.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 1,
+   "slug": "tent-door",
+   "screen": "The staff leans in the shade of the open tent door; the door cloth hangs dead still in the heat; on \"noon\" a breath lifts its fringe.",
+   "purpose": "The staff leans in the shade of the open tent door; the door cloth hangs dead still in the heat; on \"noon\" a breath lifts its fringe.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 2,
+   "slug": "three-men",
+   "screen": "Out in the white glare beyond the shade, three tall staffs in white mantles stand in a row; their light comes up as the heat shimmer clears.",
+   "purpose": "Out in the white glare beyond the shade, three tall staffs in white mantles stand in a row; their light comes up as the heat shimmer clears.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 3,
+   "slug": "ran",
+   "screen": "The staff runs from the tent across the dust towards them, footprints and puffs of dust behind it.",
+   "purpose": "The staff runs from the tent across the dust towards them, footprints and puffs of dust behind it.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 4,
+   "slug": "bowed",
+   "screen": "On \"bowed\" the staff goes down full length on the ground before the three white mantles, knocks once and lies still.",
+   "purpose": "On \"bowed\" the staff goes down full length on the ground before the three white mantles, knocks once and lies still.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 5,
+   "slug": "favor",
+   "screen": "Low over the fallen staff: the light of the three comes over it, and it rises slowly, leaning towards them.",
+   "purpose": "Low over the fallen staff",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 6,
+   "slug": "pass-by",
+   "screen": "The road beyond: the staff stands across the path in front of the three, its shadow lying over the way: do not pass by.",
+   "purpose": "The road beyond",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 7,
+   "slug": "water",
+   "screen": "A water jar tips; water pours into a stone basin at the foot of the white mantles; rings run out.",
+   "purpose": "A water jar tips; water pours into a stone basin at the foot of the white mantles; rings run out.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 8,
+   "slug": "rest-tree",
+   "screen": "Under the oak the three staffs lean against the trunk in deep shade; their mantles settle as the leaves move.",
+   "purpose": "Under the oak the three staffs lean against the trunk in deep shade; their mantles settle as the leaves move.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 9,
+   "slug": "bread",
+   "screen": "A round of bread is set down on a cloth; the cloth ripples out flat around it.",
+   "purpose": "A round of bread is set down on a cloth; the cloth ripples out flat around it.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 10,
+   "slug": "your-way",
+   "screen": "Over the bread and the shade to the white road winding away east in the heat.",
+   "purpose": "Over the bread and the shade to the white road winding away east in the heat.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 11,
+   "slug": "refreshment",
+   "screen": "A water skin hangs from a low bough of the oak, swinging and dripping into the shade; the mantles beyond.",
+   "purpose": "A water skin hangs from a low bough of the oak, swinging and dripping into the shade; the mantles beyond.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 12,
+   "slug": "do-as-said",
+   "screen": "On \"do as you have said\" the three mantles lift together in one breath of air and their light brightens.",
+   "purpose": "On \"do as you have said\" the three mantles lift together in one breath of air and their light brightens.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 13,
+   "slug": "hurried",
+   "screen": "The staff hurries back to the tent; the door cloth swings aside as it passes in; within, the red cloth.",
+   "purpose": "The staff hurries back to the tent; the door cloth swings aside as it passes in; within, the red cloth.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 14,
+   "slug": "knead",
+   "screen": "Inside: three measures of fine flour run down into a trough, one heap after another on the beat; the dough folds over.",
+   "purpose": "Inside",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 15,
+   "slug": "cakes",
+   "screen": "Cakes on a hot stone by the fire: they puff and brown, and one turns over.",
+   "purpose": "Cakes on a hot stone by the fire",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 16,
+   "slug": "herd",
+   "screen": "The fold: halter ropes with bells on their pegs along the fence; on \"chose\" one bell rope lifts from its peg and rings.",
+   "purpose": "The fold",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 17,
+   "slug": "servant",
+   "screen": "A short staff takes the bell rope and goes off along the fence at a run; smoke rises from the cooking fire.",
+   "purpose": "A short staff takes the bell rope and goes off along the fence at a run; smoke rises from the cooking fire.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 18,
+   "slug": "butter-milk",
+   "screen": "Bowls set down one after another on the cloth: butter, milk, a covered dish; the milk sways and settles.",
+   "purpose": "Bowls set down one after another on the cloth",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 19,
+   "slug": "set-before",
+   "screen": "Wide under the oak: the cloth spread with the meal before the three white mantles; the staff stands beside them.",
+   "purpose": "Wide under the oak",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 20,
+   "slug": "as-they-ate",
+   "screen": "Close on the meal in the dappled shade: on \"ate\" the round of bread parts in three along its scores.",
+   "purpose": "Close on the meal in the dappled shade",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 21,
+   "slug": "where-sarrha",
+   "screen": "The light of the three turns away from the meal and goes across the camp to the tent door.",
+   "purpose": "The light of the three turns away from the meal and goes across the camp to the tent door.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 22,
+   "slug": "in-the-tent",
+   "screen": "The tent door: just inside, the red cloth with its gold hem hangs still in the shadow.",
+   "purpose": "The tent door",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 23,
+   "slug": "return",
+   "screen": "The oak's shadow wheels round its trunk like the hand of a dial, once round: \"at this season\".",
+   "purpose": "The oak's shadow wheels round its trunk like the hand of a dial, once round",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 24,
+   "slug": "a-son",
+   "screen": "Inside the tent, behind the red cloth, the empty cradle; on \"son\" a shaft of light falls into it and it rocks once.",
+   "purpose": "Inside the tent, behind the red cloth, the empty cradle; on \"son\" a shaft of light falls into it and it rocks once.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 25,
+   "slug": "heard",
+   "screen": "The red cloth by the door curtain leans towards the gap, as if listening; the voices are outside in the light.",
+   "purpose": "The red cloth by the door curtain leans towards the gap, as if listening; the voices are outside in the light.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 26,
+   "slug": "old",
+   "screen": "Close on old things: the staff's worn foot, cracked grey wood, a faded fold of the red cloth.",
+   "purpose": "Close on old things",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 27,
+   "slug": "past-time",
+   "screen": "A dry cistern of cut stone, cracked, a little dust blowing over its floor.",
+   "purpose": "A dry cistern of cut stone, cracked, a little dust blowing over its floor.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 28,
+   "slug": "laughed",
+   "screen": "Inside, on \"laughed\" the red cloth shivers softly from hem to top, and the little bells on the door cord shake.",
+   "purpose": "Inside, on \"laughed\" the red cloth shivers softly from hem to top, and the little bells on the door cord shake.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 29,
+   "slug": "not-happened",
+   "screen": "The empty cradle in the shadow of the tent, still; dust turns in a thin beam of light.",
+   "purpose": "The empty cradle in the shadow of the tent, still; dust turns in a thin beam of light.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 30,
+   "slug": "lord-old",
+   "screen": "The staff outside in the heat, bent at its hook, leaning on the oak.",
+   "purpose": "The staff outside in the heat, bent at its hook, leaning on the oak.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 31,
+   "slug": "why-laugh",
+   "screen": "The light of the three comes to the tent door; the door cloth lifts a little in it.",
+   "purpose": "The light of the three comes to the tent door; the door cloth lifts a little in it.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 33,
+   "slug": "truly-bear",
+   "screen": "The red cloth draws in around the empty cradle, as if to cover it.",
+   "purpose": "The red cloth draws in around the empty cradle, as if to cover it.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 34,
+   "slug": "impossible",
+   "screen": "The dry cistern: on \"impossible\" water wells up through its cracked floor and fills it, holding the light.",
+   "purpose": "The dry cistern",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 35,
+   "slug": "this-season",
+   "screen": "The oak's acorns swell and drop; a seedling breaks the dust beside the cradle's rocker.",
+   "purpose": "The oak's acorns swell and drop; a seedling breaks the dust beside the cradle's rocker.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 36,
+   "slug": "will-have-son",
+   "screen": "The cradle rocks under the light; along the red cloth the gold hem lights from end to end.",
+   "purpose": "The cradle rocks under the light; along the red cloth the gold hem lights from end to end.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 37,
+   "slug": "denied",
+   "screen": "The red cloth draws back behind the curtain into the dark, folding in on itself.",
+   "purpose": "The red cloth draws back behind the curtain into the dark, folding in on itself.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 38,
+   "slug": "did-laugh",
+   "screen": "The bells on the door cord shake once more; the light rests on the red cloth, gently, and does not go.",
+   "purpose": "The bells on the door cord shake once more; the light rests on the red cloth, gently, and does not go.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 39,
+   "slug": "rose",
+   "screen": "The three staffs rise from the oak, white mantles falling straight, and turn to the east.",
+   "purpose": "The three staffs rise from the oak, white mantles falling straight, and turn to the east.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 40,
+   "slug": "on-their-way",
+   "screen": "The road east at golden hour: three white mantles and the staff go along it, their long shadows ahead.",
+   "purpose": "The road east at golden hour",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 41,
+   "slug": "hide",
+   "screen": "On the ridge at golden hour: the three white mantles and the staff at the brow; below, the plain in haze.",
+   "purpose": "On the ridge at golden hour",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 43,
+   "slug": "nation",
+   "screen": "Over the staff into the evening sky: on \"great\" the first stars come out one after another, then many.",
+   "purpose": "Over the staff into the evening sky",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 44,
+   "slug": "blessed",
+   "screen": "From the brow: a wave of light runs out across the land to every horizon.",
+   "purpose": "From the brow",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 45,
+   "slug": "children",
+   "screen": "On the road behind, small lamps come up the path in a line, one after another: a household after him.",
+   "purpose": "On the road behind, small lamps come up the path in a line, one after another",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 47,
+   "slug": "justice",
+   "screen": "A balance hangs from the staff's hook; it swings, and on \"justice\" comes level.",
+   "purpose": "A balance hangs from the staff's hook; it swings, and on \"justice\" comes level.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 48,
+   "slug": "spoken",
+   "screen": "The light comes down and rests on the staff; the wind drops.",
+   "purpose": "The light comes down and rests on the staff; the wind drops.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 49,
+   "slug": "the-cry",
+   "screen": "Far below on the dark plain, the lamps of the cities; on \"cry\" a brown haze rises from them.",
+   "purpose": "Far below on the dark plain, the lamps of the cities; on \"cry\" a brown haze rises from them.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 50,
+   "slug": "loud",
+   "screen": "The haze swells up the valley towards the ridge; the far lamps burn red through it.",
+   "purpose": "The haze swells up the valley towards the ridge; the far lamps burn red through it.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 51,
+   "slug": "go-down",
+   "screen": "The light leans out over the brow towards the plain, and the shadows of the mantles reach down the slope.",
+   "purpose": "The light leans out over the brow towards the plain, and the shadows of the mantles reach down the slope.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 53,
+   "slug": "i-will-know",
+   "screen": "Close on the far city under its haze, very small and still; the light stops above it.",
+   "purpose": "Close on the far city under its haze, very small and still; the light stops above it.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 54,
+   "slug": "departed",
+   "screen": "Two of the white mantles go down the slope path into the dusk, smaller and smaller.",
+   "purpose": "Two of the white mantles go down the slope path into the dusk, smaller and smaller.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 55,
+   "slug": "still-stood",
+   "screen": "The staff stands alone on the brow before the third white mantle and its light.",
+   "purpose": "The staff stands alone on the brow before the third white mantle and its light.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 56,
+   "slug": "came-near",
+   "screen": "The staff comes nearer, step by step, and stops before the light.",
+   "purpose": "The staff comes nearer, step by step, and stops before the light.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 57,
+   "slug": "righteous",
+   "screen": "On the flat rock between them, lamps in the dusk, some lit and some dark; a shadow passes over them all.",
+   "purpose": "On the flat rock between them, lamps in the dusk, some lit and some dark; a shadow passes over them all.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 59,
+   "slug": "fifty",
+   "screen": "Fifty small lamps are lit on the flat rock one after another, row by row.",
+   "purpose": "Fifty small lamps are lit on the flat rock one after another, row by row.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "hold": "one sung question over three lines"
+  },
+  {
+   "at": 62,
+   "slug": "far-be-it",
+   "screen": "The staff leans towards the light; the fifty flames bow in the wind and stand up again.",
+   "purpose": "The staff leans towards the light; the fifty flames bow in the wind and stand up again.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 64,
+   "slug": "judge",
+   "screen": "Under the first stars the balance on the staff swings and comes level on \"right\".",
+   "purpose": "Under the first stars the balance on the staff swings and comes level on \"right\".",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 66,
+   "slug": "spare-fifty",
+   "screen": "The light comes down over the fifty lamps, and far below the haze over the city thins.",
+   "purpose": "The light comes down over the fifty lamps, and far below the haze over the city thins.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "hold": "one sung reply over two long lines"
+  },
+  {
+   "at": 68,
+   "slug": "earth-ashes",
+   "screen": "At the staff's foot, ash and dust lift off the ground in the wind and drift through the light.",
+   "purpose": "At the staff's foot, ash and dust lift off the ground in the wind and drift through the light.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "hold": "two lines and the breath after them"
+  },
+  {
+   "at": 70,
+   "slug": "five-missing",
+   "screen": "Five lamps go out at the end of the rows, one after another.",
+   "purpose": "Five lamps go out at the end of the rows, one after another.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 72,
+   "slug": "forty-five",
+   "screen": "The light comes over the forty-five lamps that are left.",
+   "purpose": "The light comes over the forty-five lamps that are left.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 73,
+   "slug": "forty",
+   "screen": "Five more go out; forty are left.",
+   "purpose": "Five more go out; forty are left.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 74,
+   "slug": "not-forty",
+   "screen": "The light comes over the forty.",
+   "purpose": "The light comes over the forty.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 75,
+   "slug": "thirty",
+   "screen": "The staff bows low to the ground; ten more lamps go out.",
+   "purpose": "The staff bows low to the ground; ten more lamps go out.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 77,
+   "slug": "not-thirty",
+   "screen": "The light comes over the thirty.",
+   "purpose": "The light comes over the thirty.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 78,
+   "slug": "ten",
+   "screen": "The staff bows lower; lamp after lamp goes out down the rows until ten are left.",
+   "purpose": "The staff bows lower; lamp after lamp goes out down the rows until ten are left.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 80,
+   "slug": "not-ten",
+   "screen": "The light comes down over the ten lamps and stays; far below the city lamps burn on.",
+   "purpose": "The light comes down over the ten lamps and stays; far below the city lamps burn on.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "hold": "one long sung reply"
+  },
+  {
+   "at": 81,
+   "slug": "finished",
+   "screen": "The light lifts off the ridge and goes up into the stars.",
+   "purpose": "The light lifts off the ridge and goes up into the stars.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 82,
+   "slug": "returned",
+   "screen": "Night: the staff goes back down the road to the tent at Mambre; a lamp at the door.",
+   "purpose": "Night",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "hold": "one long sung line and the closing tone"
+  },
+  {
+   "at": "324.6s",
+   "slug": "end",
+   "screen": "The tent and the oak under the stars, the lamp at the door; the title again.",
+   "purpose": "The tent and the oak under the stars, the lamp at the door; the title again.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one long summer day at Mambre, then the ridge: the same light moving on",
+   "words": "sharp type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "hold": "end title over the closing tone"
+  }
+ ]
+}

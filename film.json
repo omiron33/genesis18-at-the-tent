@@ -1,0 +1,523 @@
+{
+ "samplePreset": "dove",
+ "fps": 60,
+ "tier": "ultra",
+ "samples": 16,
+ "title": "At the Tent (Genesis 18)",
+ "scenes": [
+  {
+   "id": "00",
+   "scene": "s00-title",
+   "from": 0.0,
+   "to": 9.25,
+   "hold": "title over the opening bars",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "01",
+   "scene": "s01-appeared",
+   "from": 9.25,
+   "to": 15.28,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "02",
+   "scene": "s02-tent-door",
+   "from": 15.28,
+   "to": 20.0,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "03",
+   "scene": "s03-three-men",
+   "from": 20.0,
+   "to": 24.06,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "04",
+   "scene": "s04-ran",
+   "from": 24.06,
+   "to": 26.09,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "05",
+   "scene": "s05-bowed",
+   "from": 26.09,
+   "to": 30.82,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "06",
+   "scene": "s06-favor",
+   "from": 30.82,
+   "to": 34.19,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "07",
+   "scene": "s07-pass-by",
+   "from": 34.19,
+   "to": 38.91,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "08",
+   "scene": "s08-water",
+   "from": 38.91,
+   "to": 42.96,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "09",
+   "scene": "s09-rest-tree",
+   "from": 42.96,
+   "to": 45.263,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "10",
+   "scene": "s10-bread",
+   "from": 45.263,
+   "to": 47.65,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "offBeat": "cut in the breath before \"\u201cI will bring bread for you to eat;\", which follows the previous line with no beat between"
+  },
+  {
+   "id": "11",
+   "scene": "s11-your-way",
+   "from": 47.65,
+   "to": 50.34,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "12",
+   "scene": "s12-refreshment",
+   "from": 50.34,
+   "to": 54.37,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "13",
+   "scene": "s13-do-as-said",
+   "from": 54.37,
+   "to": 59.06,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "14",
+   "scene": "s14-hurried",
+   "from": 59.06,
+   "to": 62.41,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "15",
+   "scene": "s15-knead",
+   "from": 62.41,
+   "to": 65.76,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "16",
+   "scene": "s16-cakes",
+   "from": 65.76,
+   "to": 68.43,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "17",
+   "scene": "s17-herd",
+   "from": 68.43,
+   "to": 71.584,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "18",
+   "scene": "s18-servant",
+   "from": 71.584,
+   "to": 74.47,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "offBeat": "cut in the breath before \"and gave it to his servant to prepare at once.\", which follows the previous line with no beat between"
+  },
+  {
+   "id": "19",
+   "scene": "s19-butter-milk",
+   "from": 74.47,
+   "to": 78.48,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "20",
+   "scene": "s20-set-before",
+   "from": 78.48,
+   "to": 82.5,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "21",
+   "scene": "s21-as-they-ate",
+   "from": 82.5,
+   "to": 85.18,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "22",
+   "scene": "s22-where-sarrha",
+   "from": 85.18,
+   "to": 89.21,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "23",
+   "scene": "s23-in-the-tent",
+   "from": 89.21,
+   "to": 93.25,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "24",
+   "scene": "s24-return",
+   "from": 93.25,
+   "to": 98.65,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "25",
+   "scene": "s25-a-son",
+   "from": 98.65,
+   "to": 101.36,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "26",
+   "scene": "s26-heard",
+   "from": 101.36,
+   "to": 106.08,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "27",
+   "scene": "s27-old",
+   "from": 106.08,
+   "to": 109.847,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "28",
+   "scene": "s28-past-time",
+   "from": 109.847,
+   "to": 113.387,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "offBeat": "cut in the breath before \"Sarrha was past the time of childbearing.\", which follows the previous line with no beat between"
+  },
+  {
+   "id": "29",
+   "scene": "s29-laughed",
+   "from": 113.387,
+   "to": 116.19,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "offBeat": "cut in the breath before \"Sarrha laughed within herself and said,\", which follows the previous line with no beat between"
+  },
+  {
+   "id": "30",
+   "scene": "s30-not-happened",
+   "from": 116.19,
+   "to": 121.53,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "31",
+   "scene": "s31-lord-old",
+   "from": 121.53,
+   "to": 125.39,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "32",
+   "scene": "s32-why-laugh",
+   "from": 125.39,
+   "to": 130.1,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "33",
+   "scene": "s33-truly-bear",
+   "from": 130.1,
+   "to": 135.5,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "34",
+   "scene": "s34-impossible",
+   "from": 135.5,
+   "to": 138.87,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "35",
+   "scene": "s35-this-season",
+   "from": 138.87,
+   "to": 141.57,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "36",
+   "scene": "s36-will-have-son",
+   "from": 141.57,
+   "to": 145.6,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "37",
+   "scene": "s37-denied",
+   "from": 145.6,
+   "to": 149.809,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "38",
+   "scene": "s38-did-laugh",
+   "from": 149.809,
+   "to": 152.889,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "offBeat": "cut in the breath before \"He said, \u201cNo\u2014you did laugh.\u201d\", which follows the previous line with no beat between"
+  },
+  {
+   "id": "39",
+   "scene": "s39-rose",
+   "from": 152.889,
+   "to": 157.88,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "offBeat": "cut in the breath before \"The men rose and looked toward Sodom and Gomorrha.\", which follows the previous line with no beat between"
+  },
+  {
+   "id": "40",
+   "scene": "s40-on-their-way",
+   "from": 157.88,
+   "to": 162.61,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "41",
+   "scene": "s41-hide",
+   "from": 162.61,
+   "to": 168.7,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "42",
+   "scene": "s42-nation",
+   "from": 168.7,
+   "to": 171.991,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "43",
+   "scene": "s43-blessed",
+   "from": 171.991,
+   "to": 174.81,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "offBeat": "cut in the breath before \"through him all the nations of the earth will be blessed.\u201d\", which follows the previous line with no beat between"
+  },
+  {
+   "id": "44",
+   "scene": "s44-children",
+   "from": 174.81,
+   "to": 180.93,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "45",
+   "scene": "s45-justice",
+   "from": 180.93,
+   "to": 185.02,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "46",
+   "scene": "s46-spoken",
+   "from": 185.02,
+   "to": 190.43,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "47",
+   "scene": "s47-the-cry",
+   "from": 190.43,
+   "to": 195.17,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "48",
+   "scene": "s48-loud",
+   "from": 195.17,
+   "to": 200.6,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "49",
+   "scene": "s49-go-down",
+   "from": 200.6,
+   "to": 205.9,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "50",
+   "scene": "s50-i-will-know",
+   "from": 205.9,
+   "to": 210.0,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "51",
+   "scene": "s51-departed",
+   "from": 210.0,
+   "to": 212.73,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "52",
+   "scene": "s52-still-stood",
+   "from": 212.73,
+   "to": 215.45,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "53",
+   "scene": "s53-came-near",
+   "from": 215.45,
+   "to": 217.913,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "54",
+   "scene": "s54-righteous",
+   "from": 217.913,
+   "to": 224.72,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "offBeat": "cut in the breath before \"\u201cWill you destroy the righteous with the wicked?\", which follows the previous line with no beat between"
+  },
+  {
+   "id": "55",
+   "scene": "s55-fifty",
+   "from": 224.72,
+   "to": 233.63,
+   "hold": "one sung question over three lines",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "56",
+   "scene": "s56-far-be-it",
+   "from": 233.63,
+   "to": 240.595,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "57",
+   "scene": "s57-judge",
+   "from": 240.595,
+   "to": 245.735,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "offBeat": "cut in the breath before \"Far be it! Will not the Judge of all the earth\", which follows the previous line with no beat between"
+  },
+  {
+   "id": "58",
+   "scene": "s58-spare-fifty",
+   "from": 245.735,
+   "to": 255.64,
+   "hold": "one sung reply over two long lines",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "offBeat": "cut in the breath before \"The Lord said, \u201cIf I find fifty righteous\", which follows the previous line with no beat between"
+  },
+  {
+   "id": "59",
+   "scene": "s59-earth-ashes",
+   "from": 255.64,
+   "to": 266.0,
+   "hold": "two lines and the breath after them",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "60",
+   "scene": "s60-five-missing",
+   "from": 266.0,
+   "to": 272.57,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "61",
+   "scene": "s61-forty-five",
+   "from": 272.57,
+   "to": 278.57,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "62",
+   "scene": "s62-forty",
+   "from": 278.57,
+   "to": 282.7,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "63",
+   "scene": "s63-not-forty",
+   "from": 282.7,
+   "to": 286.82,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "64",
+   "scene": "s64-thirty",
+   "from": 286.82,
+   "to": 294.39,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "65",
+   "scene": "s65-not-thirty",
+   "from": 294.39,
+   "to": 300.58,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "66",
+   "scene": "s66-ten",
+   "from": 300.58,
+   "to": 307.1,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "67",
+   "scene": "s67-not-ten",
+   "from": 307.1,
+   "to": 315.66,
+   "hold": "one long sung reply",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "68",
+   "scene": "s68-finished",
+   "from": 315.66,
+   "to": 320.3,
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "69",
+   "scene": "s69-returned",
+   "from": 320.3,
+   "to": 324.87,
+   "hold": "one long sung line and the closing tone",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "id": "70",
+   "scene": "s70-end",
+   "from": 324.87,
+   "to": 327.6,
+   "hold": "end title over the closing tone",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  }
+ ]
+}

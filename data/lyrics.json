@@ -1,0 +1,4265 @@
+{
+"source": "force-aligned to the separated vocal (local torchaudio CTC), checked against local Whisper; machine estimates",
+"whisperAgreement": 0.912,
+"duration": 327.6,
+"bpm": 88.24,
+"beats": [
+0.01,
+0.65,
+1.29,
+1.98,
+2.62,
+3.26,
+3.98,
+4.62,
+5.32,
+5.98,
+6.62,
+7.26,
+7.9,
+8.54,
+9.25,
+9.89,
+10.53,
+11.24,
+11.91,
+12.56,
+13.26,
+13.93,
+14.6,
+15.28,
+15.92,
+16.61,
+17.3,
+17.97,
+18.65,
+19.33,
+20.0,
+20.68,
+21.32,
+21.98,
+22.7,
+23.38,
+24.06,
+24.7,
+25.41,
+26.09,
+26.78,
+27.44,
+28.12,
+28.8,
+29.47,
+30.15,
+30.82,
+31.51,
+32.18,
+32.82,
+33.52,
+34.19,
+34.91,
+35.55,
+36.19,
+36.84,
+37.56,
+38.21,
+38.91,
+39.57,
+40.21,
+40.9,
+41.61,
+42.28,
+42.96,
+43.63,
+44.29,
+44.97,
+45.65,
+46.32,
+46.99,
+47.65,
+48.32,
+49.0,
+49.67,
+50.34,
+51.02,
+51.68,
+52.36,
+53.03,
+53.7,
+54.37,
+55.01,
+55.67,
+56.34,
+57.06,
+57.72,
+58.39,
+59.06,
+59.74,
+60.41,
+61.08,
+61.75,
+62.41,
+63.08,
+63.73,
+64.38,
+65.1,
+65.76,
+66.43,
+67.1,
+67.77,
+68.43,
+69.09,
+69.73,
+70.45,
+71.1,
+71.79,
+72.45,
+73.12,
+73.8,
+74.47,
+75.13,
+75.81,
+76.46,
+77.15,
+77.82,
+78.48,
+79.15,
+79.83,
+80.5,
+81.14,
+81.83,
+82.5,
+83.17,
+83.84,
+84.51,
+85.18,
+85.83,
+86.53,
+87.2,
+87.88,
+88.55,
+89.21,
+89.89,
+90.56,
+91.22,
+91.9,
+92.58,
+93.25,
+93.93,
+94.6,
+95.28,
+95.95,
+96.63,
+97.31,
+97.98,
+98.65,
+99.33,
+100.01,
+100.68,
+101.36,
+102.03,
+102.71,
+103.38,
+104.05,
+104.73,
+105.4,
+106.08,
+106.75,
+107.42,
+108.1,
+108.77,
+109.45,
+110.12,
+110.79,
+111.47,
+112.14,
+112.81,
+113.49,
+114.16,
+114.84,
+115.51,
+116.19,
+116.83,
+117.52,
+118.24,
+118.94,
+119.61,
+120.25,
+120.89,
+121.53,
+122.19,
+122.83,
+123.47,
+124.11,
+124.75,
+125.39,
+126.05,
+126.73,
+127.41,
+128.08,
+128.75,
+129.43,
+130.1,
+130.79,
+131.45,
+132.12,
+132.8,
+133.48,
+134.15,
+134.83,
+135.5,
+136.17,
+136.84,
+137.52,
+138.19,
+138.87,
+139.55,
+140.22,
+140.9,
+141.57,
+142.25,
+142.92,
+143.6,
+144.28,
+144.96,
+145.6,
+146.29,
+147.0,
+147.71,
+148.39,
+149.07,
+149.71,
+150.43,
+151.12,
+151.76,
+152.47,
+153.17,
+153.82,
+154.48,
+155.18,
+155.84,
+156.53,
+157.2,
+157.88,
+158.56,
+159.23,
+159.91,
+160.59,
+161.26,
+161.94,
+162.61,
+163.29,
+163.97,
+164.65,
+165.32,
+166.0,
+166.68,
+167.36,
+168.03,
+168.7,
+169.38,
+170.07,
+170.72,
+171.42,
+172.1,
+172.78,
+173.45,
+174.13,
+174.81,
+175.49,
+176.17,
+176.85,
+177.52,
+178.21,
+178.88,
+179.54,
+180.24,
+180.93,
+181.61,
+182.29,
+182.97,
+183.66,
+184.34,
+185.02,
+185.71,
+186.39,
+187.1,
+187.74,
+188.38,
+189.1,
+189.74,
+190.43,
+191.1,
+191.76,
+192.44,
+193.1,
+193.8,
+194.47,
+195.17,
+195.89,
+196.53,
+197.22,
+197.9,
+198.56,
+199.27,
+199.91,
+200.6,
+201.24,
+201.88,
+202.52,
+203.18,
+203.86,
+204.54,
+205.22,
+205.9,
+206.58,
+207.27,
+207.96,
+208.64,
+209.32,
+210.0,
+210.68,
+211.37,
+212.05,
+212.73,
+213.41,
+214.09,
+214.77,
+215.45,
+216.13,
+216.82,
+217.5,
+218.19,
+218.87,
+219.51,
+220.16,
+220.8,
+221.45,
+222.09,
+222.73,
+223.44,
+224.08,
+224.72,
+225.39,
+226.08,
+226.76,
+227.45,
+228.14,
+228.83,
+229.51,
+230.2,
+230.88,
+231.57,
+232.25,
+232.91,
+233.63,
+234.32,
+235.01,
+235.7,
+236.38,
+237.07,
+237.75,
+238.45,
+239.13,
+239.82,
+240.5,
+241.19,
+241.88,
+242.57,
+243.25,
+243.94,
+244.58,
+245.3,
+246.0,
+246.69,
+247.38,
+248.07,
+248.75,
+249.44,
+250.13,
+250.82,
+251.51,
+252.2,
+252.88,
+253.58,
+254.26,
+254.95,
+255.64,
+256.34,
+257.03,
+257.72,
+258.42,
+259.11,
+259.8,
+260.5,
+261.19,
+261.89,
+262.57,
+263.27,
+263.96,
+264.67,
+265.36,
+266.0,
+266.65,
+267.37,
+268.01,
+268.65,
+269.34,
+269.98,
+270.65,
+271.29,
+271.93,
+272.57,
+273.27,
+273.91,
+274.55,
+275.19,
+275.83,
+276.5,
+277.18,
+277.87,
+278.57,
+279.26,
+279.95,
+280.63,
+281.32,
+282.01,
+282.7,
+283.39,
+284.08,
+284.76,
+285.45,
+286.14,
+286.82,
+287.51,
+288.2,
+288.89,
+289.57,
+290.26,
+290.95,
+291.64,
+292.33,
+293.01,
+293.71,
+294.39,
+295.09,
+295.77,
+296.49,
+297.18,
+297.88,
+298.58,
+299.26,
+299.94,
+300.58,
+301.22,
+301.86,
+302.53,
+303.17,
+303.82,
+304.51,
+305.15,
+305.8,
+306.46,
+307.1,
+307.81,
+308.45,
+309.09,
+309.75,
+310.39,
+311.09,
+311.73,
+312.37,
+313.04,
+313.68,
+314.32,
+314.97,
+315.66,
+316.37,
+317.01,
+317.66,
+318.38,
+319.02,
+319.66,
+320.3,
+320.95,
+321.59,
+322.23,
+322.91,
+323.55,
+324.23,
+324.87,
+325.52,
+326.16,
+326.83,
+327.55
+],
+"lines": [
+{
+"text": "God appeared to Abraam by the oak of Mambre,",
+"start": 9.881,
+"end": 13.561
+},
+{
+"text": "as he sat at his tent door at noon.",
+"start": 15.861,
+"end": 18.661
+},
+{
+"text": "He looked up and saw three men standing nearby.",
+"start": 20.521,
+"end": 23.581
+},
+{
+"text": "He ran from his tent to meet them,",
+"start": 24.221,
+"end": 26.042
+},
+{
+"text": "and bowed low to the ground.",
+"start": 26.622,
+"end": 29.282
+},
+{
+"text": "He said, \u201cLord, if I have found favor with you,",
+"start": 31.282,
+"end": 34.062
+},
+{
+"text": "please do not pass your servant by.\u201d",
+"start": 34.842,
+"end": 37.822
+},
+{
+"text": "\u201cBring water, please, and wash your feet.",
+"start": 39.562,
+"end": 42.103
+},
+{
+"text": "Rest beneath the tree.\u201d",
+"start": 43.123,
+"end": 45.263
+},
+{
+"text": "\u201cI will bring bread for you to eat;",
+"start": 45.283,
+"end": 46.983
+},
+{
+"text": "then you can continue on your way.",
+"start": 47.823,
+"end": 49.943
+},
+{
+"text": "You have come to your servant for this refreshment.\u201d",
+"start": 50.843,
+"end": 54.343
+},
+{
+"text": "He said, \u201cDo as you have said.\u201d",
+"start": 54.863,
+"end": 57.303
+},
+{
+"text": "Abraam hurried to Sarrha in the tent:",
+"start": 59.704,
+"end": 62.044
+},
+{
+"text": "\u201cQuick, knead three measures of fine flour",
+"start": 63.044,
+"end": 65.544
+},
+{
+"text": "and bake some cakes.\u201d",
+"start": 65.964,
+"end": 67.464
+},
+{
+"text": "He ran to the herd, chose a tender, choice calf,",
+"start": 68.604,
+"end": 71.424
+},
+{
+"text": "and gave it to his servant to prepare at once.",
+"start": 71.664,
+"end": 74.365
+},
+{
+"text": "He brought butter, milk, and the calf he had prepared,",
+"start": 74.965,
+"end": 78.305
+},
+{
+"text": "set them before the visitors, and stood beside them",
+"start": 78.945,
+"end": 82.405
+},
+{
+"text": "under the tree as they ate.",
+"start": 82.905,
+"end": 84.525
+},
+{
+"text": "He asked him, \u201cWhere is Sarrha your wife?\u201d",
+"start": 85.345,
+"end": 88.785
+},
+{
+"text": "Abraam said, \u201cThere, in the tent.\u201d",
+"start": 89.485,
+"end": 91.486
+},
+{
+"text": "One said, \u201cI will return to you at this season,",
+"start": 93.986,
+"end": 97.626
+},
+{
+"text": "and Sarrha your wife will have a son.\u201d",
+"start": 98.806,
+"end": 100.886
+},
+{
+"text": "Sarrha heard it from the tent door behind him.",
+"start": 101.506,
+"end": 105.106
+},
+{
+"text": "Abraam and Sarrha were old, well along in years;",
+"start": 106.507,
+"end": 109.727
+},
+{
+"text": "Sarrha was past the time of childbearing.",
+"start": 109.927,
+"end": 112.987
+},
+{
+"text": "Sarrha laughed within herself and said,",
+"start": 113.467,
+"end": 115.767
+},
+{
+"text": "\u201cThis has not happened to me, even until now,",
+"start": 116.527,
+"end": 121.507
+},
+{
+"text": "and my lord is old.\u201d",
+"start": 122.227,
+"end": 123.668
+},
+{
+"text": "The Lord said to Abraam,",
+"start": 125.888,
+"end": 127.248
+},
+{
+"text": "\u201cWhy did Sarrha laugh to herself and say,",
+"start": 127.588,
+"end": 130.068
+},
+{
+"text": "\u2018Can I truly bear a child, now that I am old?\u2019\u201d",
+"start": 130.268,
+"end": 134.928
+},
+{
+"text": "\u201cIs anything impossible for the Lord?",
+"start": 135.728,
+"end": 138.408
+},
+{
+"text": "At this season I will return to you,",
+"start": 139.108,
+"end": 141.389
+},
+{
+"text": "and Sarrha will have a son.\u201d",
+"start": 142.049,
+"end": 145.129
+},
+{
+"text": "Sarrha denied it, afraid: \u201cI did not laugh.\u201d",
+"start": 146.269,
+"end": 149.749
+},
+{
+"text": "He said, \u201cNo\u2014you did laugh.\u201d",
+"start": 149.889,
+"end": 152.809
+},
+{
+"text": "The men rose and looked toward Sodom and Gomorrha.",
+"start": 152.969,
+"end": 156.81
+},
+{
+"text": "Abraam went with them to see them on their way.",
+"start": 157.97,
+"end": 161.89
+},
+{
+"text": "The Lord said, \u201cShall I hide from Abraam,",
+"start": 162.77,
+"end": 165.59
+},
+{
+"text": "my servant, what I am about to do?\u201d",
+"start": 165.71,
+"end": 168.45
+},
+{
+"text": "\u201cAbraam will become a great, populous nation;",
+"start": 169.11,
+"end": 171.85
+},
+{
+"text": "through him all the nations of the earth will be blessed.\u201d",
+"start": 172.071,
+"end": 174.631
+},
+{
+"text": "\u201cFor I know he will direct his children",
+"start": 174.991,
+"end": 177.371
+},
+{
+"text": "and his household after him to keep the Lord\u2019s way,",
+"start": 177.591,
+"end": 180.851
+},
+{
+"text": "doing justice and judgment, so the Lord may bring",
+"start": 181.251,
+"end": 184.991
+},
+{
+"text": "upon Abraam all that he has spoken.\u201d",
+"start": 185.611,
+"end": 189.192
+},
+{
+"text": "The Lord said, \u201cThe cry of Sodom and Gomorrha",
+"start": 190.712,
+"end": 195.112
+},
+{
+"text": "has grown loud before me; their sins are very great.\u201d",
+"start": 195.832,
+"end": 200.012
+},
+{
+"text": "\u201cI will go down and see whether their deeds",
+"start": 200.812,
+"end": 203.492
+},
+{
+"text": "match the cry that has reached me.",
+"start": 203.692,
+"end": 205.553
+},
+{
+"text": "If not, I will know.\u201d",
+"start": 206.453,
+"end": 208.553
+},
+{
+"text": "The men departed and came to Sodom,",
+"start": 210.473,
+"end": 212.673
+},
+{
+"text": "but Abraam still stood before the Lord.",
+"start": 212.933,
+"end": 215.433
+},
+{
+"text": "Abraam came near and said,",
+"start": 215.873,
+"end": 217.533
+},
+{
+"text": "\u201cWill you destroy the righteous with the wicked?",
+"start": 217.993,
+"end": 220.733
+},
+{
+"text": "Will the righteous be as the wicked?\u201d",
+"start": 221.574,
+"end": 224.554
+},
+{
+"text": "\u201cIf fifty righteous people are in the city,",
+"start": 224.874,
+"end": 227.034
+},
+{
+"text": "will you destroy it? Will you not spare the place",
+"start": 227.614,
+"end": 230.874
+},
+{
+"text": "for the sake of those fifty?\u201d",
+"start": 231.054,
+"end": 233.074
+},
+{
+"text": "\u201cFar be it from you to do this\u2014to destroy",
+"start": 233.974,
+"end": 237.975
+},
+{
+"text": "the righteous with the wicked, treating both alike.",
+"start": 238.155,
+"end": 240.555
+},
+{
+"text": "Far be it! Will not the Judge of all the earth",
+"start": 240.675,
+"end": 243.835
+},
+{
+"text": "do what is right?\u201d",
+"start": 244.275,
+"end": 245.575
+},
+{
+"text": "The Lord said, \u201cIf I find fifty righteous",
+"start": 245.815,
+"end": 249.095
+},
+{
+"text": "in Sodom, I will spare the whole city for their sake.\u201d",
+"start": 249.215,
+"end": 254.816
+},
+{
+"text": "Abraam answered, \u201cI have begun to speak",
+"start": 255.896,
+"end": 258.856
+},
+{
+"text": "to my Lord, though I am only earth and ashes.\u201d",
+"start": 259.276,
+"end": 263.636
+},
+{
+"text": "\u201cIf five are missing from the fifty,",
+"start": 266.236,
+"end": 268.416
+},
+{
+"text": "will you destroy the whole city for those five?\u201d",
+"start": 268.996,
+"end": 272.197
+},
+{
+"text": "He said, \u201cI will not destroy it if I find forty-five.\u201d",
+"start": 273.197,
+"end": 278.217
+},
+{
+"text": "Again Abraam said, \u201cWhat if forty are found?\u201d",
+"start": 278.817,
+"end": 282.297
+},
+{
+"text": "He said, \u201cI will not destroy it for the sake of forty.\u201d",
+"start": 282.877,
+"end": 286.497
+},
+{
+"text": "Abraam said, \u201cMay my Lord not be angry",
+"start": 287.318,
+"end": 290.858
+},
+{
+"text": "if I speak: what if thirty are found?\u201d",
+"start": 291.138,
+"end": 294.038
+},
+{
+"text": "He said, \u201cI will not destroy it for the sake of thirty.\u201d",
+"start": 294.598,
+"end": 299.638
+},
+{
+"text": "He said, \u201cMay my Lord not be angry",
+"start": 300.798,
+"end": 303.719
+},
+{
+"text": "if I speak once more: what if ten are found?\u201d",
+"start": 303.819,
+"end": 307.119
+},
+{
+"text": "He said, \u201cI will not destroy it for the sake of ten.\u201d",
+"start": 307.699,
+"end": 313.539
+},
+{
+"text": "When the Lord finished speaking with Abraam,",
+"start": 316.359,
+"end": 318.559
+},
+{
+"text": "he departed, and Abraam returned to his place.",
+"start": 320.6,
+"end": 324.48
+}
+],
+"words": [
+{
+"w": "God",
+"start": 9.881,
+"end": 10.221
+},
+{
+"w": "appeared",
+"start": 10.301,
+"end": 10.701
+},
+{
+"w": "to",
+"start": 10.761,
+"end": 10.841
+},
+{
+"w": "Abraam",
+"start": 11.061,
+"end": 11.581
+},
+{
+"w": "by",
+"start": 11.881,
+"end": 12.001
+},
+{
+"w": "the",
+"start": 12.081,
+"end": 12.181
+},
+{
+"w": "oak",
+"start": 12.361,
+"end": 12.501
+},
+{
+"w": "of",
+"start": 12.661,
+"end": 12.721
+},
+{
+"w": "Mambre,",
+"start": 12.881,
+"end": 13.561
+},
+{
+"w": "as",
+"start": 15.861,
+"end": 15.921
+},
+{
+"w": "he",
+"start": 15.981,
+"end": 16.041
+},
+{
+"w": "sat",
+"start": 16.141,
+"end": 16.441
+},
+{
+"w": "at",
+"start": 16.541,
+"end": 16.601
+},
+{
+"w": "his",
+"start": 16.661,
+"end": 16.781
+},
+{
+"w": "tent",
+"start": 16.941,
+"end": 17.201
+},
+{
+"w": "door",
+"start": 17.301,
+"end": 17.741
+},
+{
+"w": "at",
+"start": 18.081,
+"end": 18.141
+},
+{
+"w": "noon.",
+"start": 18.301,
+"end": 18.661
+},
+{
+"w": "He",
+"start": 20.521,
+"end": 20.601
+},
+{
+"w": "looked",
+"start": 20.701,
+"end": 20.901
+},
+{
+"w": "up",
+"start": 21.001,
+"end": 21.081
+},
+{
+"w": "and",
+"start": 21.241,
+"end": 21.301
+},
+{
+"w": "saw",
+"start": 21.421,
+"end": 21.641
+},
+{
+"w": "three",
+"start": 21.841,
+"end": 22.061
+},
+{
+"w": "men",
+"start": 22.181,
+"end": 22.501
+},
+{
+"w": "standing",
+"start": 22.641,
+"end": 23.061
+},
+{
+"w": "nearby.",
+"start": 23.141,
+"end": 23.581
+},
+{
+"w": "He",
+"start": 24.221,
+"end": 24.301
+},
+{
+"w": "ran",
+"start": 24.401,
+"end": 24.622
+},
+{
+"w": "from",
+"start": 24.722,
+"end": 24.862
+},
+{
+"w": "his",
+"start": 24.922,
+"end": 25.042
+},
+{
+"w": "tent",
+"start": 25.142,
+"end": 25.362
+},
+{
+"w": "to",
+"start": 25.422,
+"end": 25.502
+},
+{
+"w": "meet",
+"start": 25.602,
+"end": 25.782
+},
+{
+"w": "them,",
+"start": 25.902,
+"end": 26.042
+},
+{
+"w": "and",
+"start": 26.622,
+"end": 26.702
+},
+{
+"w": "bowed",
+"start": 26.782,
+"end": 27.182
+},
+{
+"w": "low",
+"start": 27.282,
+"end": 27.562
+},
+{
+"w": "to",
+"start": 28.602,
+"end": 28.722
+},
+{
+"w": "the",
+"start": 28.822,
+"end": 28.902
+},
+{
+"w": "ground.",
+"start": 28.962,
+"end": 29.282
+},
+{
+"w": "He",
+"start": 31.282,
+"end": 31.342
+},
+{
+"w": "said,",
+"start": 31.442,
+"end": 31.602
+},
+{
+"w": "\u201cLord,",
+"start": 31.682,
+"end": 31.982
+},
+{
+"w": "if",
+"start": 32.082,
+"end": 32.142
+},
+{
+"w": "I",
+"start": 32.322,
+"end": 32.382
+},
+{
+"w": "have",
+"start": 32.402,
+"end": 32.522
+},
+{
+"w": "found",
+"start": 32.642,
+"end": 33.022
+},
+{
+"w": "favor",
+"start": 33.162,
+"end": 33.622
+},
+{
+"w": "with",
+"start": 33.702,
+"end": 33.862
+},
+{
+"w": "you,",
+"start": 33.922,
+"end": 34.062
+},
+{
+"w": "please",
+"start": 34.842,
+"end": 35.402
+},
+{
+"w": "do",
+"start": 35.522,
+"end": 35.622
+},
+{
+"w": "not",
+"start": 35.722,
+"end": 35.902
+},
+{
+"w": "pass",
+"start": 36.022,
+"end": 36.342
+},
+{
+"w": "your",
+"start": 36.442,
+"end": 36.642
+},
+{
+"w": "servant",
+"start": 36.822,
+"end": 37.382
+},
+{
+"w": "by.\u201d",
+"start": 37.562,
+"end": 37.822
+},
+{
+"w": "\u201cBring",
+"start": 39.562,
+"end": 39.782
+},
+{
+"w": "water,",
+"start": 39.882,
+"end": 40.222
+},
+{
+"w": "please,",
+"start": 40.382,
+"end": 40.882
+},
+{
+"w": "and",
+"start": 40.983,
+"end": 41.043
+},
+{
+"w": "wash",
+"start": 41.103,
+"end": 41.343
+},
+{
+"w": "your",
+"start": 41.443,
+"end": 41.663
+},
+{
+"w": "feet.",
+"start": 41.903,
+"end": 42.103
+},
+{
+"w": "Rest",
+"start": 43.123,
+"end": 43.383
+},
+{
+"w": "beneath",
+"start": 43.463,
+"end": 44.023
+},
+{
+"w": "the",
+"start": 44.263,
+"end": 44.603
+},
+{
+"w": "tree.\u201d",
+"start": 44.963,
+"end": 45.263
+},
+{
+"w": "\u201cI",
+"start": 45.283,
+"end": 45.323
+},
+{
+"w": "will",
+"start": 45.323,
+"end": 45.483
+},
+{
+"w": "bring",
+"start": 45.503,
+"end": 45.723
+},
+{
+"w": "bread",
+"start": 45.823,
+"end": 46.123
+},
+{
+"w": "for",
+"start": 46.283,
+"end": 46.403
+},
+{
+"w": "you",
+"start": 46.483,
+"end": 46.603
+},
+{
+"w": "to",
+"start": 46.803,
+"end": 46.883
+},
+{
+"w": "eat;",
+"start": 46.923,
+"end": 46.983
+},
+{
+"w": "then",
+"start": 47.823,
+"end": 47.903
+},
+{
+"w": "you",
+"start": 47.983,
+"end": 48.063
+},
+{
+"w": "can",
+"start": 48.143,
+"end": 48.243
+},
+{
+"w": "continue",
+"start": 48.323,
+"end": 48.923
+},
+{
+"w": "on",
+"start": 49.163,
+"end": 49.263
+},
+{
+"w": "your",
+"start": 49.363,
+"end": 49.583
+},
+{
+"w": "way.",
+"start": 49.683,
+"end": 49.943
+},
+{
+"w": "You",
+"start": 50.843,
+"end": 50.943
+},
+{
+"w": "have",
+"start": 51.003,
+"end": 51.143
+},
+{
+"w": "come",
+"start": 51.203,
+"end": 51.483
+},
+{
+"w": "to",
+"start": 51.683,
+"end": 51.783
+},
+{
+"w": "your",
+"start": 51.883,
+"end": 52.023
+},
+{
+"w": "servant",
+"start": 52.183,
+"end": 52.703
+},
+{
+"w": "for",
+"start": 52.843,
+"end": 53.063
+},
+{
+"w": "this",
+"start": 53.363,
+"end": 53.543
+},
+{
+"w": "refreshment.\u201d",
+"start": 53.643,
+"end": 54.343
+},
+{
+"w": "He",
+"start": 54.863,
+"end": 54.923
+},
+{
+"w": "said,",
+"start": 54.983,
+"end": 55.163
+},
+{
+"w": "\u201cDo",
+"start": 56.043,
+"end": 56.103
+},
+{
+"w": "as",
+"start": 56.283,
+"end": 56.343
+},
+{
+"w": "you",
+"start": 56.403,
+"end": 56.503
+},
+{
+"w": "have",
+"start": 56.623,
+"end": 56.783
+},
+{
+"w": "said.\u201d",
+"start": 57.003,
+"end": 57.303
+},
+{
+"w": "Abraam",
+"start": 59.704,
+"end": 60.024
+},
+{
+"w": "hurried",
+"start": 60.124,
+"end": 60.504
+},
+{
+"w": "to",
+"start": 60.564,
+"end": 60.664
+},
+{
+"w": "Sarrha",
+"start": 60.824,
+"end": 61.344
+},
+{
+"w": "in",
+"start": 61.504,
+"end": 61.564
+},
+{
+"w": "the",
+"start": 61.604,
+"end": 61.704
+},
+{
+"w": "tent:",
+"start": 61.804,
+"end": 62.044
+},
+{
+"w": "\u201cQuick,",
+"start": 63.044,
+"end": 63.264
+},
+{
+"w": "knead",
+"start": 63.384,
+"end": 63.624
+},
+{
+"w": "three",
+"start": 63.724,
+"end": 63.944
+},
+{
+"w": "measures",
+"start": 64.064,
+"end": 64.404
+},
+{
+"w": "of",
+"start": 64.484,
+"end": 64.544
+},
+{
+"w": "fine",
+"start": 64.604,
+"end": 64.904
+},
+{
+"w": "flour",
+"start": 65.064,
+"end": 65.544
+},
+{
+"w": "and",
+"start": 65.964,
+"end": 66.024
+},
+{
+"w": "bake",
+"start": 66.104,
+"end": 66.324
+},
+{
+"w": "some",
+"start": 66.404,
+"end": 66.804
+},
+{
+"w": "cakes.\u201d",
+"start": 67.064,
+"end": 67.464
+},
+{
+"w": "He",
+"start": 68.604,
+"end": 68.684
+},
+{
+"w": "ran",
+"start": 68.784,
+"end": 69.024
+},
+{
+"w": "to",
+"start": 69.104,
+"end": 69.204
+},
+{
+"w": "the",
+"start": 69.264,
+"end": 69.404
+},
+{
+"w": "herd,",
+"start": 69.484,
+"end": 69.704
+},
+{
+"w": "chose",
+"start": 69.764,
+"end": 69.964
+},
+{
+"w": "a",
+"start": 70.044,
+"end": 70.104
+},
+{
+"w": "tender,",
+"start": 70.164,
+"end": 70.544
+},
+{
+"w": "choice",
+"start": 70.604,
+"end": 70.904
+},
+{
+"w": "calf,",
+"start": 71.104,
+"end": 71.424
+},
+{
+"w": "and",
+"start": 71.664,
+"end": 71.744
+},
+{
+"w": "gave",
+"start": 71.784,
+"end": 71.964
+},
+{
+"w": "it",
+"start": 72.044,
+"end": 72.104
+},
+{
+"w": "to",
+"start": 72.144,
+"end": 72.244
+},
+{
+"w": "his",
+"start": 72.364,
+"end": 72.464
+},
+{
+"w": "servant",
+"start": 72.604,
+"end": 73.104
+},
+{
+"w": "to",
+"start": 73.144,
+"end": 73.224
+},
+{
+"w": "prepare",
+"start": 73.324,
+"end": 73.825
+},
+{
+"w": "at",
+"start": 73.965,
+"end": 74.025
+},
+{
+"w": "once.",
+"start": 74.185,
+"end": 74.365
+},
+{
+"w": "He",
+"start": 74.965,
+"end": 75.045
+},
+{
+"w": "brought",
+"start": 75.125,
+"end": 75.345
+},
+{
+"w": "butter,",
+"start": 75.465,
+"end": 75.745
+},
+{
+"w": "milk,",
+"start": 75.825,
+"end": 76.065
+},
+{
+"w": "and",
+"start": 76.205,
+"end": 76.265
+},
+{
+"w": "the",
+"start": 76.325,
+"end": 76.405
+},
+{
+"w": "calf",
+"start": 76.485,
+"end": 76.785
+},
+{
+"w": "he",
+"start": 77.005,
+"end": 77.085
+},
+{
+"w": "had",
+"start": 77.185,
+"end": 77.345
+},
+{
+"w": "prepared,",
+"start": 77.485,
+"end": 78.305
+},
+{
+"w": "set",
+"start": 78.945,
+"end": 79.085
+},
+{
+"w": "them",
+"start": 79.145,
+"end": 79.265
+},
+{
+"w": "before",
+"start": 79.345,
+"end": 79.985
+},
+{
+"w": "the",
+"start": 80.025,
+"end": 80.105
+},
+{
+"w": "visitors,",
+"start": 80.185,
+"end": 80.865
+},
+{
+"w": "and",
+"start": 81.025,
+"end": 81.105
+},
+{
+"w": "stood",
+"start": 81.225,
+"end": 81.525
+},
+{
+"w": "beside",
+"start": 81.605,
+"end": 82.205
+},
+{
+"w": "them",
+"start": 82.285,
+"end": 82.405
+},
+{
+"w": "under",
+"start": 82.905,
+"end": 83.105
+},
+{
+"w": "the",
+"start": 83.165,
+"end": 83.265
+},
+{
+"w": "tree",
+"start": 83.345,
+"end": 83.645
+},
+{
+"w": "as",
+"start": 83.765,
+"end": 83.825
+},
+{
+"w": "they",
+"start": 83.905,
+"end": 84.125
+},
+{
+"w": "ate.",
+"start": 84.365,
+"end": 84.525
+},
+{
+"w": "He",
+"start": 85.345,
+"end": 85.445
+},
+{
+"w": "asked",
+"start": 85.625,
+"end": 85.825
+},
+{
+"w": "him,",
+"start": 85.865,
+"end": 85.985
+},
+{
+"w": "\u201cWhere",
+"start": 86.205,
+"end": 86.445
+},
+{
+"w": "is",
+"start": 86.985,
+"end": 87.105
+},
+{
+"w": "Sarrha",
+"start": 87.505,
+"end": 87.965
+},
+{
+"w": "your",
+"start": 88.045,
+"end": 88.425
+},
+{
+"w": "wife?\u201d",
+"start": 88.545,
+"end": 88.785
+},
+{
+"w": "Abraam",
+"start": 89.485,
+"end": 89.885
+},
+{
+"w": "said,",
+"start": 90.025,
+"end": 90.246
+},
+{
+"w": "\u201cThere,",
+"start": 90.386,
+"end": 90.746
+},
+{
+"w": "in",
+"start": 90.946,
+"end": 91.006
+},
+{
+"w": "the",
+"start": 91.066,
+"end": 91.146
+},
+{
+"w": "tent.\u201d",
+"start": 91.246,
+"end": 91.486
+},
+{
+"w": "One",
+"start": 93.986,
+"end": 94.106
+},
+{
+"w": "said,",
+"start": 94.226,
+"end": 94.566
+},
+{
+"w": "\u201cI",
+"start": 94.786,
+"end": 94.846
+},
+{
+"w": "will",
+"start": 94.986,
+"end": 95.246
+},
+{
+"w": "return",
+"start": 95.286,
+"end": 96.046
+},
+{
+"w": "to",
+"start": 96.106,
+"end": 96.246
+},
+{
+"w": "you",
+"start": 96.326,
+"end": 96.386
+},
+{
+"w": "at",
+"start": 96.546,
+"end": 96.606
+},
+{
+"w": "this",
+"start": 96.686,
+"end": 96.846
+},
+{
+"w": "season,",
+"start": 97.026,
+"end": 97.626
+},
+{
+"w": "and",
+"start": 98.806,
+"end": 98.886
+},
+{
+"w": "Sarrha",
+"start": 98.946,
+"end": 99.266
+},
+{
+"w": "your",
+"start": 99.346,
+"end": 99.486
+},
+{
+"w": "wife",
+"start": 99.546,
+"end": 99.826
+},
+{
+"w": "will",
+"start": 99.966,
+"end": 100.166
+},
+{
+"w": "have",
+"start": 100.226,
+"end": 100.386
+},
+{
+"w": "a",
+"start": 100.486,
+"end": 100.546
+},
+{
+"w": "son.\u201d",
+"start": 100.646,
+"end": 100.886
+},
+{
+"w": "Sarrha",
+"start": 101.506,
+"end": 102.106
+},
+{
+"w": "heard",
+"start": 102.226,
+"end": 102.526
+},
+{
+"w": "it",
+"start": 102.586,
+"end": 102.646
+},
+{
+"w": "from",
+"start": 102.706,
+"end": 102.846
+},
+{
+"w": "the",
+"start": 102.926,
+"end": 102.986
+},
+{
+"w": "tent",
+"start": 103.066,
+"end": 103.286
+},
+{
+"w": "door",
+"start": 103.386,
+"end": 103.926
+},
+{
+"w": "behind",
+"start": 104.086,
+"end": 104.826
+},
+{
+"w": "him.",
+"start": 104.926,
+"end": 105.106
+},
+{
+"w": "Abraam",
+"start": 106.507,
+"end": 106.747
+},
+{
+"w": "and",
+"start": 106.867,
+"end": 106.947
+},
+{
+"w": "Sarrha",
+"start": 107.067,
+"end": 107.427
+},
+{
+"w": "were",
+"start": 107.567,
+"end": 107.767
+},
+{
+"w": "old,",
+"start": 108.027,
+"end": 108.167
+},
+{
+"w": "well",
+"start": 108.427,
+"end": 108.607
+},
+{
+"w": "along",
+"start": 108.687,
+"end": 108.967
+},
+{
+"w": "in",
+"start": 109.047,
+"end": 109.107
+},
+{
+"w": "years;",
+"start": 109.227,
+"end": 109.727
+},
+{
+"w": "Sarrha",
+"start": 109.927,
+"end": 110.387
+},
+{
+"w": "was",
+"start": 110.487,
+"end": 110.627
+},
+{
+"w": "past",
+"start": 110.747,
+"end": 111.067
+},
+{
+"w": "the",
+"start": 111.147,
+"end": 111.227
+},
+{
+"w": "time",
+"start": 111.307,
+"end": 111.607
+},
+{
+"w": "of",
+"start": 111.687,
+"end": 111.747
+},
+{
+"w": "childbearing.",
+"start": 111.887,
+"end": 112.987
+},
+{
+"w": "Sarrha",
+"start": 113.467,
+"end": 113.827
+},
+{
+"w": "laughed",
+"start": 113.967,
+"end": 114.247
+},
+{
+"w": "within",
+"start": 114.347,
+"end": 114.627
+},
+{
+"w": "herself",
+"start": 114.707,
+"end": 115.127
+},
+{
+"w": "and",
+"start": 115.267,
+"end": 115.347
+},
+{
+"w": "said,",
+"start": 115.467,
+"end": 115.767
+},
+{
+"w": "\u201cThis",
+"start": 116.527,
+"end": 116.627
+},
+{
+"w": "has",
+"start": 116.667,
+"end": 116.847
+},
+{
+"w": "not",
+"start": 116.927,
+"end": 117.087
+},
+{
+"w": "happened",
+"start": 117.187,
+"end": 117.747
+},
+{
+"w": "to",
+"start": 117.867,
+"end": 118.027
+},
+{
+"w": "me,",
+"start": 118.227,
+"end": 118.387
+},
+{
+"w": "even",
+"start": 120.107,
+"end": 120.367
+},
+{
+"w": "until",
+"start": 120.567,
+"end": 121.067
+},
+{
+"w": "now,",
+"start": 121.287,
+"end": 121.507
+},
+{
+"w": "and",
+"start": 122.227,
+"end": 122.307
+},
+{
+"w": "my",
+"start": 122.367,
+"end": 122.527
+},
+{
+"w": "lord",
+"start": 122.687,
+"end": 123.008
+},
+{
+"w": "is",
+"start": 123.248,
+"end": 123.328
+},
+{
+"w": "old.\u201d",
+"start": 123.528,
+"end": 123.668
+},
+{
+"w": "The",
+"start": 125.888,
+"end": 125.968
+},
+{
+"w": "Lord",
+"start": 126.048,
+"end": 126.288
+},
+{
+"w": "said",
+"start": 126.368,
+"end": 126.528
+},
+{
+"w": "to",
+"start": 126.588,
+"end": 126.708
+},
+{
+"w": "Abraam,",
+"start": 126.888,
+"end": 127.248
+},
+{
+"w": "\u201cWhy",
+"start": 127.588,
+"end": 127.768
+},
+{
+"w": "did",
+"start": 127.868,
+"end": 127.968
+},
+{
+"w": "Sarrha",
+"start": 128.128,
+"end": 128.468
+},
+{
+"w": "laugh",
+"start": 128.588,
+"end": 128.848
+},
+{
+"w": "to",
+"start": 128.928,
+"end": 129.028
+},
+{
+"w": "herself",
+"start": 129.108,
+"end": 129.508
+},
+{
+"w": "and",
+"start": 129.648,
+"end": 129.708
+},
+{
+"w": "say,",
+"start": 129.808,
+"end": 130.068
+},
+{
+"w": "\u2018Can",
+"start": 130.268,
+"end": 130.368
+},
+{
+"w": "I",
+"start": 130.508,
+"end": 130.568
+},
+{
+"w": "truly",
+"start": 130.728,
+"end": 131.108
+},
+{
+"w": "bear",
+"start": 131.268,
+"end": 131.568
+},
+{
+"w": "a",
+"start": 131.688,
+"end": 131.748
+},
+{
+"w": "child,",
+"start": 131.828,
+"end": 132.528
+},
+{
+"w": "now",
+"start": 132.608,
+"end": 133.388
+},
+{
+"w": "that",
+"start": 133.488,
+"end": 133.648
+},
+{
+"w": "I",
+"start": 134.008,
+"end": 134.068
+},
+{
+"w": "am",
+"start": 134.328,
+"end": 134.408
+},
+{
+"w": "old?\u2019\u201d",
+"start": 134.748,
+"end": 134.928
+},
+{
+"w": "\u201cIs",
+"start": 135.728,
+"end": 135.808
+},
+{
+"w": "anything",
+"start": 135.928,
+"end": 136.428
+},
+{
+"w": "impossible",
+"start": 136.508,
+"end": 137.388
+},
+{
+"w": "for",
+"start": 137.528,
+"end": 137.768
+},
+{
+"w": "the",
+"start": 137.868,
+"end": 137.948
+},
+{
+"w": "Lord?",
+"start": 138.028,
+"end": 138.408
+},
+{
+"w": "At",
+"start": 139.108,
+"end": 139.168
+},
+{
+"w": "this",
+"start": 139.228,
+"end": 139.369
+},
+{
+"w": "season",
+"start": 139.509,
+"end": 139.889
+},
+{
+"w": "I",
+"start": 140.089,
+"end": 140.149
+},
+{
+"w": "will",
+"start": 140.269,
+"end": 140.529
+},
+{
+"w": "return",
+"start": 140.569,
+"end": 141.029
+},
+{
+"w": "to",
+"start": 141.069,
+"end": 141.149
+},
+{
+"w": "you,",
+"start": 141.249,
+"end": 141.389
+},
+{
+"w": "and",
+"start": 142.049,
+"end": 142.129
+},
+{
+"w": "Sarrha",
+"start": 142.229,
+"end": 142.769
+},
+{
+"w": "will",
+"start": 143.949,
+"end": 144.169
+},
+{
+"w": "have",
+"start": 144.269,
+"end": 144.809
+},
+{
+"w": "a",
+"start": 144.949,
+"end": 145.009
+},
+{
+"w": "son.\u201d",
+"start": 145.049,
+"end": 145.129
+},
+{
+"w": "Sarrha",
+"start": 146.269,
+"end": 146.609
+},
+{
+"w": "denied",
+"start": 146.709,
+"end": 147.209
+},
+{
+"w": "it,",
+"start": 147.309,
+"end": 147.369
+},
+{
+"w": "afraid:",
+"start": 147.449,
+"end": 147.989
+},
+{
+"w": "\u201cI",
+"start": 148.229,
+"end": 148.289
+},
+{
+"w": "did",
+"start": 148.729,
+"end": 148.909
+},
+{
+"w": "not",
+"start": 149.089,
+"end": 149.269
+},
+{
+"w": "laugh.\u201d",
+"start": 149.389,
+"end": 149.749
+},
+{
+"w": "He",
+"start": 149.889,
+"end": 149.969
+},
+{
+"w": "said,",
+"start": 150.049,
+"end": 150.249
+},
+{
+"w": "\u201cNo\u2014you",
+"start": 150.409,
+"end": 151.769
+},
+{
+"w": "did",
+"start": 151.969,
+"end": 152.249
+},
+{
+"w": "laugh.\u201d",
+"start": 152.429,
+"end": 152.809
+},
+{
+"w": "The",
+"start": 152.969,
+"end": 153.049
+},
+{
+"w": "men",
+"start": 153.149,
+"end": 153.329
+},
+{
+"w": "rose",
+"start": 153.489,
+"end": 153.849
+},
+{
+"w": "and",
+"start": 154.069,
+"end": 154.149
+},
+{
+"w": "looked",
+"start": 154.189,
+"end": 154.329
+},
+{
+"w": "toward",
+"start": 154.489,
+"end": 154.829
+},
+{
+"w": "Sodom",
+"start": 155.129,
+"end": 155.469
+},
+{
+"w": "and",
+"start": 155.65,
+"end": 155.75
+},
+{
+"w": "Gomorrha.",
+"start": 155.85,
+"end": 156.81
+},
+{
+"w": "Abraam",
+"start": 157.97,
+"end": 158.25
+},
+{
+"w": "went",
+"start": 158.43,
+"end": 158.61
+},
+{
+"w": "with",
+"start": 158.75,
+"end": 158.95
+},
+{
+"w": "them",
+"start": 159.07,
+"end": 159.27
+},
+{
+"w": "to",
+"start": 159.71,
+"end": 159.77
+},
+{
+"w": "see",
+"start": 159.87,
+"end": 160.05
+},
+{
+"w": "them",
+"start": 160.13,
+"end": 160.43
+},
+{
+"w": "on",
+"start": 160.57,
+"end": 160.65
+},
+{
+"w": "their",
+"start": 160.79,
+"end": 161.27
+},
+{
+"w": "way.",
+"start": 161.61,
+"end": 161.89
+},
+{
+"w": "The",
+"start": 162.77,
+"end": 162.85
+},
+{
+"w": "Lord",
+"start": 162.95,
+"end": 163.19
+},
+{
+"w": "said,",
+"start": 163.29,
+"end": 163.47
+},
+{
+"w": "\u201cShall",
+"start": 163.59,
+"end": 163.83
+},
+{
+"w": "I",
+"start": 163.93,
+"end": 163.99
+},
+{
+"w": "hide",
+"start": 164.09,
+"end": 164.69
+},
+{
+"w": "from",
+"start": 164.79,
+"end": 164.91
+},
+{
+"w": "Abraam,",
+"start": 165.09,
+"end": 165.59
+},
+{
+"w": "my",
+"start": 165.71,
+"end": 165.83
+},
+{
+"w": "servant,",
+"start": 166.07,
+"end": 166.53
+},
+{
+"w": "what",
+"start": 166.85,
+"end": 166.99
+},
+{
+"w": "I",
+"start": 167.19,
+"end": 167.25
+},
+{
+"w": "am",
+"start": 167.55,
+"end": 167.63
+},
+{
+"w": "about",
+"start": 167.77,
+"end": 168.11
+},
+{
+"w": "to",
+"start": 168.17,
+"end": 168.27
+},
+{
+"w": "do?\u201d",
+"start": 168.37,
+"end": 168.45
+},
+{
+"w": "\u201cAbraam",
+"start": 169.11,
+"end": 169.41
+},
+{
+"w": "will",
+"start": 169.53,
+"end": 169.71
+},
+{
+"w": "become",
+"start": 169.77,
+"end": 170.13
+},
+{
+"w": "a",
+"start": 170.31,
+"end": 170.37
+},
+{
+"w": "great,",
+"start": 170.43,
+"end": 170.63
+},
+{
+"w": "populous",
+"start": 170.73,
+"end": 171.27
+},
+{
+"w": "nation;",
+"start": 171.43,
+"end": 171.85
+},
+{
+"w": "through",
+"start": 172.071,
+"end": 172.271
+},
+{
+"w": "him",
+"start": 172.331,
+"end": 172.411
+},
+{
+"w": "all",
+"start": 172.511,
+"end": 172.611
+},
+{
+"w": "the",
+"start": 172.631,
+"end": 172.711
+},
+{
+"w": "nations",
+"start": 172.771,
+"end": 173.111
+},
+{
+"w": "of",
+"start": 173.191,
+"end": 173.251
+},
+{
+"w": "the",
+"start": 173.331,
+"end": 173.411
+},
+{
+"w": "earth",
+"start": 173.551,
+"end": 173.711
+},
+{
+"w": "will",
+"start": 173.791,
+"end": 173.971
+},
+{
+"w": "be",
+"start": 174.011,
+"end": 174.091
+},
+{
+"w": "blessed.\u201d",
+"start": 174.231,
+"end": 174.631
+},
+{
+"w": "\u201cFor",
+"start": 174.991,
+"end": 175.131
+},
+{
+"w": "I",
+"start": 175.231,
+"end": 175.291
+},
+{
+"w": "know",
+"start": 175.351,
+"end": 175.551
+},
+{
+"w": "he",
+"start": 175.671,
+"end": 175.771
+},
+{
+"w": "will",
+"start": 175.831,
+"end": 175.991
+},
+{
+"w": "direct",
+"start": 176.011,
+"end": 176.451
+},
+{
+"w": "his",
+"start": 176.571,
+"end": 176.711
+},
+{
+"w": "children",
+"start": 176.831,
+"end": 177.371
+},
+{
+"w": "and",
+"start": 177.591,
+"end": 177.671
+},
+{
+"w": "his",
+"start": 177.731,
+"end": 177.831
+},
+{
+"w": "household",
+"start": 177.891,
+"end": 178.431
+},
+{
+"w": "after",
+"start": 178.551,
+"end": 178.871
+},
+{
+"w": "him",
+"start": 178.951,
+"end": 179.151
+},
+{
+"w": "to",
+"start": 179.371,
+"end": 179.451
+},
+{
+"w": "keep",
+"start": 179.571,
+"end": 179.771
+},
+{
+"w": "the",
+"start": 179.891,
+"end": 179.971
+},
+{
+"w": "Lord\u2019s",
+"start": 180.051,
+"end": 180.491
+},
+{
+"w": "way,",
+"start": 180.591,
+"end": 180.851
+},
+{
+"w": "doing",
+"start": 181.251,
+"end": 181.591
+},
+{
+"w": "justice",
+"start": 181.651,
+"end": 182.171
+},
+{
+"w": "and",
+"start": 182.291,
+"end": 182.411
+},
+{
+"w": "judgment,",
+"start": 182.511,
+"end": 183.011
+},
+{
+"w": "so",
+"start": 183.131,
+"end": 183.251
+},
+{
+"w": "the",
+"start": 183.371,
+"end": 183.451
+},
+{
+"w": "Lord",
+"start": 183.511,
+"end": 184.151
+},
+{
+"w": "may",
+"start": 184.371,
+"end": 184.531
+},
+{
+"w": "bring",
+"start": 184.691,
+"end": 184.991
+},
+{
+"w": "upon",
+"start": 185.611,
+"end": 185.931
+},
+{
+"w": "Abraam",
+"start": 186.291,
+"end": 186.991
+},
+{
+"w": "all",
+"start": 187.391,
+"end": 187.531
+},
+{
+"w": "that",
+"start": 187.611,
+"end": 187.751
+},
+{
+"w": "he",
+"start": 187.811,
+"end": 187.931
+},
+{
+"w": "has",
+"start": 188.111,
+"end": 188.472
+},
+{
+"w": "spoken.\u201d",
+"start": 188.712,
+"end": 189.192
+},
+{
+"w": "The",
+"start": 190.712,
+"end": 190.792
+},
+{
+"w": "Lord",
+"start": 190.872,
+"end": 191.092
+},
+{
+"w": "said,",
+"start": 191.212,
+"end": 191.592
+},
+{
+"w": "\u201cThe",
+"start": 191.752,
+"end": 191.812
+},
+{
+"w": "cry",
+"start": 191.912,
+"end": 192.632
+},
+{
+"w": "of",
+"start": 192.852,
+"end": 192.912
+},
+{
+"w": "Sodom",
+"start": 193.092,
+"end": 193.552
+},
+{
+"w": "and",
+"start": 193.832,
+"end": 194.012
+},
+{
+"w": "Gomorrha",
+"start": 194.492,
+"end": 195.112
+},
+{
+"w": "has",
+"start": 195.832,
+"end": 195.972
+},
+{
+"w": "grown",
+"start": 196.012,
+"end": 196.272
+},
+{
+"w": "loud",
+"start": 196.392,
+"end": 196.652
+},
+{
+"w": "before",
+"start": 196.712,
+"end": 197.432
+},
+{
+"w": "me;",
+"start": 197.552,
+"end": 197.652
+},
+{
+"w": "their",
+"start": 198.232,
+"end": 198.392
+},
+{
+"w": "sins",
+"start": 198.552,
+"end": 199.032
+},
+{
+"w": "are",
+"start": 199.152,
+"end": 199.232
+},
+{
+"w": "very",
+"start": 199.292,
+"end": 199.572
+},
+{
+"w": "great.\u201d",
+"start": 199.732,
+"end": 200.012
+},
+{
+"w": "\u201cI",
+"start": 200.812,
+"end": 200.872
+},
+{
+"w": "will",
+"start": 200.972,
+"end": 201.192
+},
+{
+"w": "go",
+"start": 201.232,
+"end": 201.332
+},
+{
+"w": "down",
+"start": 201.492,
+"end": 201.792
+},
+{
+"w": "and",
+"start": 201.912,
+"end": 201.992
+},
+{
+"w": "see",
+"start": 202.132,
+"end": 202.272
+},
+{
+"w": "whether",
+"start": 202.332,
+"end": 202.632
+},
+{
+"w": "their",
+"start": 202.672,
+"end": 202.892
+},
+{
+"w": "deeds",
+"start": 203.012,
+"end": 203.492
+},
+{
+"w": "match",
+"start": 203.692,
+"end": 203.952
+},
+{
+"w": "the",
+"start": 204.052,
+"end": 204.132
+},
+{
+"w": "cry",
+"start": 204.232,
+"end": 204.552
+},
+{
+"w": "that",
+"start": 204.712,
+"end": 204.853
+},
+{
+"w": "has",
+"start": 204.913,
+"end": 204.993
+},
+{
+"w": "reached",
+"start": 205.093,
+"end": 205.373
+},
+{
+"w": "me.",
+"start": 205.453,
+"end": 205.553
+},
+{
+"w": "If",
+"start": 206.453,
+"end": 206.513
+},
+{
+"w": "not,",
+"start": 206.633,
+"end": 206.813
+},
+{
+"w": "I",
+"start": 207.573,
+"end": 207.633
+},
+{
+"w": "will",
+"start": 207.793,
+"end": 208.073
+},
+{
+"w": "know.\u201d",
+"start": 208.273,
+"end": 208.553
+},
+{
+"w": "The",
+"start": 210.473,
+"end": 210.573
+},
+{
+"w": "men",
+"start": 210.673,
+"end": 210.813
+},
+{
+"w": "departed",
+"start": 210.873,
+"end": 211.513
+},
+{
+"w": "and",
+"start": 211.573,
+"end": 211.653
+},
+{
+"w": "came",
+"start": 211.713,
+"end": 212.053
+},
+{
+"w": "to",
+"start": 212.213,
+"end": 212.293
+},
+{
+"w": "Sodom,",
+"start": 212.353,
+"end": 212.673
+},
+{
+"w": "but",
+"start": 212.933,
+"end": 213.053
+},
+{
+"w": "Abraam",
+"start": 213.153,
+"end": 213.553
+},
+{
+"w": "still",
+"start": 213.673,
+"end": 213.933
+},
+{
+"w": "stood",
+"start": 214.013,
+"end": 214.313
+},
+{
+"w": "before",
+"start": 214.433,
+"end": 214.873
+},
+{
+"w": "the",
+"start": 214.953,
+"end": 215.033
+},
+{
+"w": "Lord.",
+"start": 215.113,
+"end": 215.433
+},
+{
+"w": "Abraam",
+"start": 215.873,
+"end": 216.193
+},
+{
+"w": "came",
+"start": 216.293,
+"end": 216.573
+},
+{
+"w": "near",
+"start": 216.693,
+"end": 216.953
+},
+{
+"w": "and",
+"start": 217.073,
+"end": 217.133
+},
+{
+"w": "said,",
+"start": 217.293,
+"end": 217.533
+},
+{
+"w": "\u201cWill",
+"start": 217.993,
+"end": 218.153
+},
+{
+"w": "you",
+"start": 218.193,
+"end": 218.273
+},
+{
+"w": "destroy",
+"start": 218.393,
+"end": 218.953
+},
+{
+"w": "the",
+"start": 219.073,
+"end": 219.133
+},
+{
+"w": "righteous",
+"start": 219.233,
+"end": 219.773
+},
+{
+"w": "with",
+"start": 219.893,
+"end": 220.113
+},
+{
+"w": "the",
+"start": 220.213,
+"end": 220.333
+},
+{
+"w": "wicked?",
+"start": 220.413,
+"end": 220.733
+},
+{
+"w": "Will",
+"start": 221.574,
+"end": 221.774
+},
+{
+"w": "the",
+"start": 221.794,
+"end": 221.874
+},
+{
+"w": "righteous",
+"start": 221.974,
+"end": 222.514
+},
+{
+"w": "be",
+"start": 222.654,
+"end": 222.854
+},
+{
+"w": "as",
+"start": 223.634,
+"end": 223.714
+},
+{
+"w": "the",
+"start": 223.814,
+"end": 223.914
+},
+{
+"w": "wicked?\u201d",
+"start": 224.014,
+"end": 224.554
+},
+{
+"w": "\u201cIf",
+"start": 224.874,
+"end": 224.934
+},
+{
+"w": "fifty",
+"start": 225.014,
+"end": 225.314
+},
+{
+"w": "righteous",
+"start": 225.394,
+"end": 225.714
+},
+{
+"w": "people",
+"start": 225.754,
+"end": 226.074
+},
+{
+"w": "are",
+"start": 226.194,
+"end": 226.294
+},
+{
+"w": "in",
+"start": 226.374,
+"end": 226.434
+},
+{
+"w": "the",
+"start": 226.574,
+"end": 226.654
+},
+{
+"w": "city,",
+"start": 226.754,
+"end": 227.034
+},
+{
+"w": "will",
+"start": 227.614,
+"end": 227.774
+},
+{
+"w": "you",
+"start": 227.814,
+"end": 227.894
+},
+{
+"w": "destroy",
+"start": 227.974,
+"end": 228.474
+},
+{
+"w": "it?",
+"start": 228.494,
+"end": 228.554
+},
+{
+"w": "Will",
+"start": 229.334,
+"end": 229.474
+},
+{
+"w": "you",
+"start": 229.514,
+"end": 229.594
+},
+{
+"w": "not",
+"start": 229.694,
+"end": 229.834
+},
+{
+"w": "spare",
+"start": 229.934,
+"end": 230.334
+},
+{
+"w": "the",
+"start": 230.354,
+"end": 230.414
+},
+{
+"w": "place",
+"start": 230.534,
+"end": 230.874
+},
+{
+"w": "for",
+"start": 231.054,
+"end": 231.194
+},
+{
+"w": "the",
+"start": 231.274,
+"end": 231.334
+},
+{
+"w": "sake",
+"start": 231.474,
+"end": 231.754
+},
+{
+"w": "of",
+"start": 231.834,
+"end": 231.894
+},
+{
+"w": "those",
+"start": 231.974,
+"end": 232.294
+},
+{
+"w": "fifty?\u201d",
+"start": 232.554,
+"end": 233.074
+},
+{
+"w": "\u201cFar",
+"start": 233.974,
+"end": 234.514
+},
+{
+"w": "be",
+"start": 234.694,
+"end": 234.834
+},
+{
+"w": "it",
+"start": 234.934,
+"end": 234.994
+},
+{
+"w": "from",
+"start": 235.174,
+"end": 235.354
+},
+{
+"w": "you",
+"start": 235.534,
+"end": 235.694
+},
+{
+"w": "to",
+"start": 235.894,
+"end": 235.974
+},
+{
+"w": "do",
+"start": 236.054,
+"end": 236.194
+},
+{
+"w": "this\u2014to",
+"start": 236.254,
+"end": 237.334
+},
+{
+"w": "destroy",
+"start": 237.414,
+"end": 237.975
+},
+{
+"w": "the",
+"start": 238.155,
+"end": 238.235
+},
+{
+"w": "righteous",
+"start": 238.315,
+"end": 238.755
+},
+{
+"w": "with",
+"start": 238.795,
+"end": 238.935
+},
+{
+"w": "the",
+"start": 238.975,
+"end": 239.055
+},
+{
+"w": "wicked,",
+"start": 239.135,
+"end": 239.415
+},
+{
+"w": "treating",
+"start": 239.455,
+"end": 239.775
+},
+{
+"w": "both",
+"start": 239.835,
+"end": 240.075
+},
+{
+"w": "alike.",
+"start": 240.235,
+"end": 240.555
+},
+{
+"w": "Far",
+"start": 240.675,
+"end": 241.055
+},
+{
+"w": "be",
+"start": 241.215,
+"end": 241.335
+},
+{
+"w": "it!",
+"start": 241.415,
+"end": 241.475
+},
+{
+"w": "Will",
+"start": 242.035,
+"end": 242.195
+},
+{
+"w": "not",
+"start": 242.255,
+"end": 242.375
+},
+{
+"w": "the",
+"start": 242.435,
+"end": 242.535
+},
+{
+"w": "Judge",
+"start": 242.635,
+"end": 242.955
+},
+{
+"w": "of",
+"start": 243.035,
+"end": 243.095
+},
+{
+"w": "all",
+"start": 243.275,
+"end": 243.395
+},
+{
+"w": "the",
+"start": 243.475,
+"end": 243.555
+},
+{
+"w": "earth",
+"start": 243.675,
+"end": 243.835
+},
+{
+"w": "do",
+"start": 244.275,
+"end": 244.415
+},
+{
+"w": "what",
+"start": 244.775,
+"end": 244.975
+},
+{
+"w": "is",
+"start": 245.075,
+"end": 245.135
+},
+{
+"w": "right?\u201d",
+"start": 245.315,
+"end": 245.575
+},
+{
+"w": "The",
+"start": 245.815,
+"end": 245.915
+},
+{
+"w": "Lord",
+"start": 245.995,
+"end": 246.215
+},
+{
+"w": "said,",
+"start": 246.315,
+"end": 246.575
+},
+{
+"w": "\u201cIf",
+"start": 246.915,
+"end": 246.975
+},
+{
+"w": "I",
+"start": 247.135,
+"end": 247.195
+},
+{
+"w": "find",
+"start": 247.355,
+"end": 247.735
+},
+{
+"w": "fifty",
+"start": 248.055,
+"end": 248.515
+},
+{
+"w": "righteous",
+"start": 248.615,
+"end": 249.095
+},
+{
+"w": "in",
+"start": 249.215,
+"end": 249.275
+},
+{
+"w": "Sodom,",
+"start": 249.415,
+"end": 249.775
+},
+{
+"w": "I",
+"start": 250.375,
+"end": 250.435
+},
+{
+"w": "will",
+"start": 250.455,
+"end": 250.635
+},
+{
+"w": "spare",
+"start": 250.715,
+"end": 251.115
+},
+{
+"w": "the",
+"start": 251.175,
+"end": 251.235
+},
+{
+"w": "whole",
+"start": 251.355,
+"end": 252.235
+},
+{
+"w": "city",
+"start": 252.535,
+"end": 252.895
+},
+{
+"w": "for",
+"start": 253.715,
+"end": 253.875
+},
+{
+"w": "their",
+"start": 253.956,
+"end": 254.136
+},
+{
+"w": "sake.\u201d",
+"start": 254.556,
+"end": 254.816
+},
+{
+"w": "Abraam",
+"start": 255.896,
+"end": 256.196
+},
+{
+"w": "answered,",
+"start": 256.296,
+"end": 256.676
+},
+{
+"w": "\u201cI",
+"start": 257.316,
+"end": 257.376
+},
+{
+"w": "have",
+"start": 257.416,
+"end": 257.536
+},
+{
+"w": "begun",
+"start": 257.596,
+"end": 258.016
+},
+{
+"w": "to",
+"start": 258.256,
+"end": 258.356
+},
+{
+"w": "speak",
+"start": 258.456,
+"end": 258.856
+},
+{
+"w": "to",
+"start": 259.276,
+"end": 259.376
+},
+{
+"w": "my",
+"start": 259.476,
+"end": 259.716
+},
+{
+"w": "Lord,",
+"start": 259.836,
+"end": 260.176
+},
+{
+"w": "though",
+"start": 261.416,
+"end": 261.596
+},
+{
+"w": "I",
+"start": 261.696,
+"end": 261.756
+},
+{
+"w": "am",
+"start": 261.836,
+"end": 261.896
+},
+{
+"w": "only",
+"start": 262.036,
+"end": 262.316
+},
+{
+"w": "earth",
+"start": 262.456,
+"end": 262.676
+},
+{
+"w": "and",
+"start": 262.856,
+"end": 262.916
+},
+{
+"w": "ashes.\u201d",
+"start": 263.196,
+"end": 263.636
+},
+{
+"w": "\u201cIf",
+"start": 266.236,
+"end": 266.296
+},
+{
+"w": "five",
+"start": 266.396,
+"end": 266.716
+},
+{
+"w": "are",
+"start": 266.816,
+"end": 266.896
+},
+{
+"w": "missing",
+"start": 266.956,
+"end": 267.356
+},
+{
+"w": "from",
+"start": 267.476,
+"end": 267.636
+},
+{
+"w": "the",
+"start": 267.736,
+"end": 267.816
+},
+{
+"w": "fifty,",
+"start": 267.956,
+"end": 268.416
+},
+{
+"w": "will",
+"start": 268.996,
+"end": 269.156
+},
+{
+"w": "you",
+"start": 269.176,
+"end": 269.276
+},
+{
+"w": "destroy",
+"start": 269.376,
+"end": 269.956
+},
+{
+"w": "the",
+"start": 270.096,
+"end": 270.196
+},
+{
+"w": "whole",
+"start": 270.297,
+"end": 270.557
+},
+{
+"w": "city",
+"start": 270.737,
+"end": 271.017
+},
+{
+"w": "for",
+"start": 271.117,
+"end": 271.237
+},
+{
+"w": "those",
+"start": 271.317,
+"end": 271.637
+},
+{
+"w": "five?\u201d",
+"start": 271.817,
+"end": 272.197
+},
+{
+"w": "He",
+"start": 273.197,
+"end": 273.277
+},
+{
+"w": "said,",
+"start": 273.357,
+"end": 273.597
+},
+{
+"w": "\u201cI",
+"start": 273.797,
+"end": 273.857
+},
+{
+"w": "will",
+"start": 273.897,
+"end": 274.057
+},
+{
+"w": "not",
+"start": 274.097,
+"end": 274.237
+},
+{
+"w": "destroy",
+"start": 274.357,
+"end": 275.017
+},
+{
+"w": "it",
+"start": 275.077,
+"end": 275.137
+},
+{
+"w": "if",
+"start": 276.017,
+"end": 276.077
+},
+{
+"w": "I",
+"start": 276.237,
+"end": 276.297
+},
+{
+"w": "find",
+"start": 276.477,
+"end": 276.917
+},
+{
+"w": "forty-five.\u201d",
+"start": 277.177,
+"end": 278.217
+},
+{
+"w": "Again",
+"start": 278.817,
+"end": 279.217
+},
+{
+"w": "Abraam",
+"start": 279.357,
+"end": 279.677
+},
+{
+"w": "said,",
+"start": 279.817,
+"end": 279.997
+},
+{
+"w": "\u201cWhat",
+"start": 280.297,
+"end": 280.497
+},
+{
+"w": "if",
+"start": 280.597,
+"end": 280.657
+},
+{
+"w": "forty",
+"start": 280.817,
+"end": 281.397
+},
+{
+"w": "are",
+"start": 281.617,
+"end": 281.817
+},
+{
+"w": "found?\u201d",
+"start": 281.997,
+"end": 282.297
+},
+{
+"w": "He",
+"start": 282.877,
+"end": 282.957
+},
+{
+"w": "said,",
+"start": 283.037,
+"end": 283.237
+},
+{
+"w": "\u201cI",
+"start": 283.377,
+"end": 283.437
+},
+{
+"w": "will",
+"start": 283.557,
+"end": 283.717
+},
+{
+"w": "not",
+"start": 283.777,
+"end": 283.897
+},
+{
+"w": "destroy",
+"start": 283.977,
+"end": 284.537
+},
+{
+"w": "it",
+"start": 284.577,
+"end": 284.637
+},
+{
+"w": "for",
+"start": 284.917,
+"end": 285.057
+},
+{
+"w": "the",
+"start": 285.137,
+"end": 285.217
+},
+{
+"w": "sake",
+"start": 285.397,
+"end": 285.757
+},
+{
+"w": "of",
+"start": 285.877,
+"end": 285.937
+},
+{
+"w": "forty.\u201d",
+"start": 286.117,
+"end": 286.497
+},
+{
+"w": "Abraam",
+"start": 287.318,
+"end": 287.698
+},
+{
+"w": "said,",
+"start": 287.858,
+"end": 288.078
+},
+{
+"w": "\u201cMay",
+"start": 288.538,
+"end": 288.678
+},
+{
+"w": "my",
+"start": 288.758,
+"end": 288.898
+},
+{
+"w": "Lord",
+"start": 289.038,
+"end": 289.398
+},
+{
+"w": "not",
+"start": 289.598,
+"end": 289.798
+},
+{
+"w": "be",
+"start": 289.938,
+"end": 290.098
+},
+{
+"w": "angry",
+"start": 290.478,
+"end": 290.858
+},
+{
+"w": "if",
+"start": 291.138,
+"end": 291.278
+},
+{
+"w": "I",
+"start": 291.398,
+"end": 291.458
+},
+{
+"w": "speak:",
+"start": 291.458,
+"end": 291.858
+},
+{
+"w": "what",
+"start": 292.498,
+"end": 292.678
+},
+{
+"w": "if",
+"start": 292.778,
+"end": 292.838
+},
+{
+"w": "thirty",
+"start": 293.018,
+"end": 293.278
+},
+{
+"w": "are",
+"start": 293.418,
+"end": 293.578
+},
+{
+"w": "found?\u201d",
+"start": 293.678,
+"end": 294.038
+},
+{
+"w": "He",
+"start": 294.598,
+"end": 294.658
+},
+{
+"w": "said,",
+"start": 294.738,
+"end": 294.918
+},
+{
+"w": "\u201cI",
+"start": 295.138,
+"end": 295.198
+},
+{
+"w": "will",
+"start": 295.258,
+"end": 295.438
+},
+{
+"w": "not",
+"start": 295.498,
+"end": 295.658
+},
+{
+"w": "destroy",
+"start": 295.818,
+"end": 296.438
+},
+{
+"w": "it",
+"start": 296.538,
+"end": 296.598
+},
+{
+"w": "for",
+"start": 297.858,
+"end": 298.078
+},
+{
+"w": "the",
+"start": 298.198,
+"end": 298.278
+},
+{
+"w": "sake",
+"start": 298.398,
+"end": 298.678
+},
+{
+"w": "of",
+"start": 298.858,
+"end": 298.918
+},
+{
+"w": "thirty.\u201d",
+"start": 299.218,
+"end": 299.638
+},
+{
+"w": "He",
+"start": 300.798,
+"end": 300.878
+},
+{
+"w": "said,",
+"start": 300.958,
+"end": 301.218
+},
+{
+"w": "\u201cMay",
+"start": 301.358,
+"end": 301.458
+},
+{
+"w": "my",
+"start": 301.538,
+"end": 301.698
+},
+{
+"w": "Lord",
+"start": 301.838,
+"end": 302.398
+},
+{
+"w": "not",
+"start": 302.558,
+"end": 302.718
+},
+{
+"w": "be",
+"start": 302.878,
+"end": 303.039
+},
+{
+"w": "angry",
+"start": 303.319,
+"end": 303.719
+},
+{
+"w": "if",
+"start": 303.819,
+"end": 303.879
+},
+{
+"w": "I",
+"start": 303.999,
+"end": 304.059
+},
+{
+"w": "speak",
+"start": 304.179,
+"end": 304.459
+},
+{
+"w": "once",
+"start": 304.679,
+"end": 304.839
+},
+{
+"w": "more:",
+"start": 304.979,
+"end": 305.299
+},
+{
+"w": "what",
+"start": 305.819,
+"end": 305.939
+},
+{
+"w": "if",
+"start": 306.019,
+"end": 306.079
+},
+{
+"w": "ten",
+"start": 306.179,
+"end": 306.339
+},
+{
+"w": "are",
+"start": 306.479,
+"end": 306.659
+},
+{
+"w": "found?\u201d",
+"start": 306.839,
+"end": 307.119
+},
+{
+"w": "He",
+"start": 307.699,
+"end": 307.799
+},
+{
+"w": "said,",
+"start": 307.859,
+"end": 308.059
+},
+{
+"w": "\u201cI",
+"start": 309.059,
+"end": 309.119
+},
+{
+"w": "will",
+"start": 309.139,
+"end": 309.319
+},
+{
+"w": "not",
+"start": 309.379,
+"end": 309.539
+},
+{
+"w": "destroy",
+"start": 309.699,
+"end": 310.299
+},
+{
+"w": "it",
+"start": 310.399,
+"end": 310.459
+},
+{
+"w": "for",
+"start": 311.959,
+"end": 312.079
+},
+{
+"w": "the",
+"start": 312.159,
+"end": 312.239
+},
+{
+"w": "sake",
+"start": 312.319,
+"end": 312.679
+},
+{
+"w": "of",
+"start": 312.839,
+"end": 312.899
+},
+{
+"w": "ten.\u201d",
+"start": 313.219,
+"end": 313.539
+},
+{
+"w": "When",
+"start": 316.359,
+"end": 316.439
+},
+{
+"w": "the",
+"start": 316.459,
+"end": 316.519
+},
+{
+"w": "Lord",
+"start": 316.579,
+"end": 316.939
+},
+{
+"w": "finished",
+"start": 317.099,
+"end": 317.439
+},
+{
+"w": "speaking",
+"start": 317.499,
+"end": 317.919
+},
+{
+"w": "with",
+"start": 317.979,
+"end": 318.119
+},
+{
+"w": "Abraam,",
+"start": 318.239,
+"end": 318.559
+},
+{
+"w": "he",
+"start": 320.6,
+"end": 320.68
+},
+{
+"w": "departed,",
+"start": 320.74,
+"end": 321.14
+},
+{
+"w": "and",
+"start": 322.52,
+"end": 322.6
+},
+{
+"w": "Abraam",
+"start": 322.72,
+"end": 323.08
+},
+{
+"w": "returned",
+"start": 323.22,
+"end": 323.7
+},
+{
+"w": "to",
+"start": 323.8,
+"end": 323.88
+},
+{
+"w": "his",
+"start": 323.98,
+"end": 324.08
+},
+{
+"w": "place.",
+"start": 324.18,
+"end": 324.48
+}
+],
+"timingChecks": "Evidence notes for data/lyrics.json (no word times were changed by hand): two local CTC models agree within 0.15 s on 663 of 670 words; the take does not sing the \"twenty\" exchange (Genesis 18:31), so intake/sung-lyrics.txt leaves those three lines out (Whisper hears the same)."
+}
