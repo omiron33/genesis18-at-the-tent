@@ -7,7 +7,7 @@ import { grow, branches, leafMat } from '/song/lib/tree.js';
 export default shot('s35-this-season', {
   sky: { hour: 'noon', az: 200, el: 56, extent: 5, center: [1.2, 0.3, -3.6], gust: 0.4 },
   build(S, P) {
-    const R = mambre(S, { at: [1, -3], n: 30000, r: 9 }), sc = S.scene, ts = W('season', P.from), c = at(1.2, -3.6); K.cradle(sc, [c[0] - 0.35, c[1] + 0.02, c[2] - 0.1], { rot: 0.5, s: 1.4, bedCol: [0.80, 0.46, 0.10], hoop: true });
+    const R = mambre(S, { at: [1, -3], n: 30000, r: 9 }), sc = S.scene, ts = W('season', P.from), c = at(1.2, -3.6); 
     const ac = [0, 1, 2, 3].map((i) => K.mesh(new THREE.SphereGeometry(0.012, 14, 10), K.mat('wood'), sc, [c[0] + 0.3 + 0.1 * i, c[1] + 2.0, c[2] + 0.2 - 0.12 * i]));
     const sp = new THREE.Group(); sp.position.set(c[0] + 0.32, c[1], c[2] + 0.12); sc.add(sp); const stem = K.mesh(K.sweep([K.V(0, -0.02, 0), K.V(0.005, 0.06, 0), K.V(-0.01, 0.13, 0.005)], 0.004, { S: 6 }), K.mat('plain', { surf: 'alb = vec3(.25, .32, .10); rough = .6;' }, 'stem'), sp);
     const lv = [1, -1].map((s) => { const m = K.mesh(new THREE.PlaneGeometry(0.05, 0.025), leafMat ? K.mat('leaf', { side: THREE.DoubleSide, u: { uColA: [0.18, 0.30, 0.06], uColB: [0.25, 0.38, 0.08] } }, 'seedleaf') : null, sp, [s * 0.026, 0.13, 0]); m.rotation.set(-0.5, 0, s * 0.3); return m; });

@@ -13,5 +13,5 @@ export default shot('s52-still-stood', {
     const Gy = glory(sc, { from: [0.6, 12, -4], to: at(0, -7), angle: 0.13, I: 2000, air: 1.6, color: LORD });
     return { update(t) { R.set(t); L.set(t); Gy.set(t, 0.5 + 0.6 * rise(t, ts, 1.0)); } };
   },
-  camera: (P) => rig({ from: P.from, to: P.to, path: [[-0.4, 0.9, -1.0], [-0.2, 0.95, -1.6], [0.0, 1.0, -2.2]], look: [-0.1, 1.0, -7.0], fov: [42, 38], enter: 'moving', exit: 'moving', handheld: 0.06 }),
+  camera: (P) => rig({ from: P.from, to: P.to, path: [[-0.4, 2.0, -1.0], [-0.2, 2.0, -1.6], [0.0, 2.0, -2.2]], look: [-0.1, 0.9, -7.0], fov: [42, 38], enter: 'moving', exit: 'moving', handheld: 0.06 }),
 });

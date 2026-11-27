@@ -27,3 +27,16 @@ rock and cloth; the low-poly near shrubs on the ridge removed.
 Not fixed, and why: the balance stands on its own post instead of hanging from the hook (s45, s57); the sand's small
 stone pattern; the plain below the ridge is still a hazy plane without relief; s28 and s34 share one composition;
 footprints in the run; the flour stream is still simple. One round only.
+
+# Three-critic panel on the finished film, version 2 (2026-11-26)
+
+Three new reviewers, started together, none able to see the others, with no build context, from the encoded film.
+Look and realism 5, motion and staging 5, story, emotion and theology 6.5. No hard-rule breach. The owner and the
+panel both named clipping: Sarrha's red cloth through the tent roof (s23, s26, s32), a door band hanging in the
+air, a bell cord above the roof, mantles through rocks and the lamp rock, the jar through the basin, bowls through
+each other, the red cloth through the cradle, and mantle hems floating on bare pole ends.
+
+Version 3 fixed those: the red cloth hangs on its own poles under the roof; the door band is gone; the bells hang
+under the roof; the mantles reach the ground and stand clear of every rock; the jar, the bowls and the cloth keep
+clear; plus fewer pebbles in the ground, softer city haze, and new cameras for s32, s38, s61, s63 and s65.
+**Version 3 has not been scored by this panel.**

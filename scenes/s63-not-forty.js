@@ -11,5 +11,5 @@ export default shot('s63-not-forty', {
     const Q = prayer(S, P), tw = W('forty', P.from), n0 = 40, n1 = 40, dt = Math.min(0.32, 2.2 / Math.max(1, n0 - n1));
     return { update(t) { Q.set(t, (i) => (i < n1 ? 1 : i >= n0 ? 0 : 1 - rise(t, tw - 0.1 + (n0 - 1 - i) * dt, 0.18)), 0.5 + 1.1 * rise(t, tw - 0.3, 0.7));  } };
   },
-  camera: (P) => rig({ from: P.from, to: P.to, path: [[-2.6, 1.3, -3.6], [-2.3, 1.35, -3.9], [-2.0, 1.4, -4.2]], look: [0.2, 0.6, -6.1], fov: [44, 40], enter: 'moving', exit: 'moving', handheld: 0.05 }),
+  camera: (P) => rig({ from: P.from, to: P.to, path: [[-1.0, 1.6, -9.2], [-0.6, 1.65, -9.0], [-0.2, 1.7, -8.8]], look: [0.2, 0.4, -5.8], fov: [44, 40], enter: 'moving', exit: 'moving', handheld: 0.05 }),
 });

@@ -11,5 +11,5 @@ export default shot('s65-not-thirty', {
     const Q = prayer(S, P), tw = W('thirty', P.from), n0 = 30, n1 = 30, dt = Math.min(0.32, 2.2 / Math.max(1, n0 - n1));
     return { update(t) { Q.set(t, (i) => (i < n1 ? 1 : i >= n0 ? 0 : 1 - rise(t, tw - 0.1 + (n0 - 1 - i) * dt, 0.18)), 0.5 + 1.1 * rise(t, tw - 0.3, 0.7)); K.lean(Q.st, 0.48 - 0.2 * rise(t, tw, 1.5), Math.PI / 2 - 0.2); } };
   },
-  camera: (P) => rig({ from: P.from, to: P.to, path: [[0.6, 2.2, -2.8], [0.2, 2.3, -3.0], [-0.2, 2.4, -3.2]], look: [0, 0.3, -6.0], fov: [42, 38], enter: 'moving', exit: 'moving', handheld: 0.05 }),
+  camera: (P) => rig({ from: P.from, to: P.to, path: [[0.5, 3.4, -4.4], [0.3, 3.7, -4.8], [0.1, 3.9, -5.2]], look: [0, 0.3, -6.05], fov: [42, 40], enter: 'moving', exit: 'moving', handheld: 0.05 }),
 });
